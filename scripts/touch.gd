@@ -15,6 +15,8 @@ var on_alt := Callable()
 func text() -> String:
 	if not enabled:
 		return ""
+	if Game.touch:
+		return prompt + ("  /  " + alt_prompt if alt_prompt != "" else "")
 	var s := "[E] " + prompt if prompt != "" else ""
 	if alt_prompt != "":
 		s += "    [F] " + alt_prompt

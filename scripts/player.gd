@@ -45,6 +45,7 @@ var _safe := Vector3(3.2, 0.05, 9.4)
 
 
 func _ready() -> void:
+	add_to_group("pemain")
 	set_torch(false)
 
 
@@ -66,11 +67,7 @@ func _unhandled_input(e: InputEvent) -> void:
 	if not control:
 		return
 	if e is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		_yaw -= e.relative.x * 0.0022 * Game.sensitivity
-		_pitch = clampf(_pitch - e.relative.y * 0.0022 * Game.sensitivity, -1.45, 1.45)
-		if spot:
-			_yaw = _base_yaw + clampf(wrapf(_yaw - _base_yaw, -PI, PI), -spot.yaw_limit, spot.yaw_limit)
-			_pitch = clampf(_pitch, -0.35, 0.35)
+		look(e.relative)
 	elif e.is_action_pressed("torch") and has_torch:
 		set_torch(not torch_on)
 		Sfx.play("click", -8)
@@ -78,6 +75,14 @@ func _unhandled_input(e: InputEvent) -> void:
 		interact()
 	elif e.is_action_pressed("alt") and target:
 		target.use_alt(self)
+
+
+func look(relative: Vector2) -> void:
+	_yaw -= relative.x * 0.0022 * Game.sensitivity
+	_pitch = clampf(_pitch - relative.y * 0.0022 * Game.sensitivity, -1.45, 1.45)
+	if spot:
+		_yaw = _base_yaw + clampf(wrapf(_yaw - _base_yaw, -PI, PI), -spot.yaw_limit, spot.yaw_limit)
+		_pitch = clampf(_pitch, -0.35, 0.35)
 
 
 func interact() -> void:

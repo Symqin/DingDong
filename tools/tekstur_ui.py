@@ -67,3 +67,8 @@ save(np.ones((128, 128, 3)), np.asarray(im) / 255, 'lingkaran')
 # Gelap di sisi kiri menu supaya tulisan terbaca
 w, h = 512, 256; y, x = np.mgrid[0:h, 0:w].astype(float)
 save(np.zeros((h, w, 3)), 0.86 * ss(1.0, 0.15, x / w) , 'gelap_kiri')
+
+# Tombol sentuh: lingkaran gelap tembus pandang dengan coretan di tepinya
+s = 256; y, x = np.mgrid[0:s, 0:s].astype(float); r = np.hypot(x - s / 2 + .5, y - s / 2 + .5)
+ring = np.asarray(im.resize((s, s), Image.LANCZOS)) / 255; fill = 0.42 * ss(98, 92, r)
+a = np.maximum(fill, ring); save(np.ones((s, s, 3)) * (ring / np.maximum(a, 1e-3))[..., None], a, 'tombol_sentuh')

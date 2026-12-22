@@ -48,8 +48,38 @@ func _ready() -> void:
 		show_panel(_back_to))
 	for l: Label in [%Petunjuk, %Takarir, %Tujuan, %Barang]:
 		l.text = ""
+	if Game.touch:
+		_touch_layout()
+		get_tree().root.size_changed.connect(_touch_layout)
 	_refresh_options()
 	show_panel("")
+
+
+## Susunan untuk HP: tulisan lebih besar, bar pindah ke atas supaya tidak tertutup stik, dan hindari poni layar.
+func _touch_layout() -> void:
+	get_tree().root.content_scale_factor = 1.2
+	%TombolLayar.visible = false
+	%Tombol2.visible = false
+	%TombolSentuh.visible = true
+	%LabelSensitivitas.text = "Kecepatan melihat"
+	%Takarir.offset_left = -440.0
+	%Takarir.offset_right = 440.0
+	for s: Control in [%Sensitivitas, %Volume]:
+		s.custom_minimum_size.y = 58
+	var y := 150.0
+	for b: Control in [%BarSenter, %BarTenaga, %BarNapas]:
+		b.anchor_top = 0.0
+		b.anchor_bottom = 0.0
+		b.offset_top = y
+		b.offset_bottom = y + 30.0
+		y += 34.0
+	var view := get_viewport().get_visible_rect().size
+	%Kertas.scale = Vector2.ONE * minf(1.0, (view.y - 100.0) / 960.0)
+	if OS.has_feature("mobile"):
+		var win := Vector2(DisplayServer.window_get_size())
+		var safe := DisplayServer.get_display_safe_area()
+		%Permainan.offset_left = safe.position.x / win.x * view.x
+		%Permainan.offset_right = -maxf(0.0, win.x - safe.end.x) / win.x * view.x
 
 
 func _open_options(from: String) -> void:
@@ -84,16 +114,17 @@ func play_mode(v: bool) -> void:
 	%Permainan.visible = v
 	if v:
 		show_panel("")
-		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+		Game.capture_mouse()
 
 
 func set_paused(v: bool) -> void:
 	get_tree().paused = v
+	%KontrolSentuh.reset()
 	if v:
 		show_panel("pause")
 	else:
 		show_panel("")
-		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+		Game.capture_mouse()
 
 
 func _input(e: InputEvent) -> void:
@@ -106,8 +137,20 @@ func _input(e: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 
 
+## Tombol Kembali di Android.
+func _go_back() -> void:
+	if %CaraMain.visible or %Pengaturan.visible:
+		show_panel(_back_to)
+	elif playing:
+		set_paused(not get_tree().paused)
+	elif %MenuUtama.visible:
+		get_tree().quit()
+
+
 func _notification(what: int) -> void:
-	if what == NOTIFICATION_APPLICATION_FOCUS_OUT and playing and is_inside_tree() and not OS.has_feature("no_autopause") and not get_tree().root.has_meta("testing"):
+	if what == NOTIFICATION_WM_GO_BACK_REQUEST:
+		_go_back()
+	if what in [NOTIFICATION_APPLICATION_FOCUS_OUT, NOTIFICATION_APPLICATION_PAUSED] and playing and is_inside_tree() and not OS.has_feature("no_autopause") and not get_tree().root.has_meta("testing"):
 		set_paused(true)
 
 
@@ -154,8 +197,10 @@ func track(p: Player) -> void:
 	post.set_shader_parameter("danger", p.danger)
 	post.set_shader_parameter("threat", p.threat)
 	post.set_shader_parameter("beat", p.beat)
-	%Petunjuk.text = "[E] Keluar    [Spasi] Tahan napas" if p.spot else (p.target.text() if p.target else "")
+	%Petunjuk.text = ("" if Game.touch else "[E] Keluar    [Spasi] Tahan napas") if p.spot else (p.target.text() if p.target else "")
 	%TitikBidik.color.a = 0.9 if p.target else 0.35
+	if Game.touch:
+		%KontrolSentuh.track(p)
 	_bar(%BarSenter, p.battery, p.has_torch)
 	_bar(%BarTenaga, p.stamina, p.stamina < 0.99)
 	_bar(%BarNapas, p.breath, p.spot != null)

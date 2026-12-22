@@ -64,7 +64,7 @@ func _quality() -> void:
 	var hi := Game.high_quality
 	env.volumetric_fog_enabled = hi
 	env.ssao_enabled = hi
-	get_viewport().scaling_3d_scale = 1.0 if hi else 0.7
+	get_viewport().scaling_3d_scale = 1.0 if hi else (0.6 if OS.has_feature("mobile") else 0.7)
 	for c in house.candles:
 		c.light.shadow_enabled = hi
 
@@ -455,7 +455,7 @@ func _caught() -> void:
 	hud._black.color.a = 1.0
 	Sfx.play("slam", 0)
 	await _wait(1.2)
-	_finish("bad", "KETEMU", "Kamu kalah petak umpet.\n%s" % ("Tahan napas dengan Spasi saat dia memeriksa tempatmu." if act == 2 else "Ganti-ganti tempat sembunyi. Dia ingat yang sering kamu pakai."), "Coba lagi dari babak %d" % act)
+	_finish("bad", "KETEMU", "Kamu kalah petak umpet.\n%s" % (("Tahan napas saat dia" if Game.touch else "Tahan napas dengan Spasi saat dia") + " memeriksa tempatmu." if act == 2 else "Ganti-ganti tempat sembunyi. Dia ingat yang sering kamu pakai."), "Coba lagi dari babak %d" % act)
 
 
 func _finish(id: String, title: String, text: String, retry: String) -> void:

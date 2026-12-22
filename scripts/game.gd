@@ -11,6 +11,8 @@ var sensitivity := 1.0
 var volume := 0.8
 var high_quality := true
 var fullscreen := false
+## Layar sentuh: otomatis di HP, atau di komputer lewat `-- --sentuh` untuk mencoba.
+var touch := OS.has_feature("mobile") or "--sentuh" in OS.get_cmdline_user_args()
 
 
 func _enter_tree() -> void:
@@ -34,11 +36,14 @@ func _enter_tree() -> void:
 	rv.damping = 0.6
 	rv.wet = 0.22
 	AudioServer.add_bus_effect(AudioServer.get_bus_index("Fx"), rv)
+	if OS.has_feature("mobile"):
+		high_quality = false
+		Engine.max_fps = 60
 	var c := ConfigFile.new()
 	if c.load(SAVE) == OK:
 		sensitivity = c.get_value("s", "sensitivity", 1.0)
 		volume = c.get_value("s", "volume", 0.8)
-		high_quality = c.get_value("s", "high_quality", true)
+		high_quality = c.get_value("s", "high_quality", high_quality)
 		fullscreen = c.get_value("s", "fullscreen", false)
 
 
@@ -48,12 +53,16 @@ func _ready() -> void:
 
 func apply_settings() -> void:
 	AudioServer.set_bus_volume_db(0, linear_to_db(maxf(volume, 0.0001)))
-	if DisplayServer.get_name() != "headless":
+	if DisplayServer.get_name() != "headless" and not OS.has_feature("mobile"):
 		var want := DisplayServer.WINDOW_MODE_FULLSCREEN if fullscreen else DisplayServer.WINDOW_MODE_WINDOWED
 		var now := DisplayServer.window_get_mode()
 		if fullscreen != (now == DisplayServer.WINDOW_MODE_FULLSCREEN):
 			DisplayServer.window_set_mode(want)
 	settings_changed.emit()
+
+
+func capture_mouse() -> void:
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if touch else Input.MOUSE_MODE_CAPTURED
 
 
 func save_settings() -> void:

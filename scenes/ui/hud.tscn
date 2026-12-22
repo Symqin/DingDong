@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" path="res://textures/ui/lingkaran.png" id="8_lingkar"]
 [ext_resource type="Texture2D" path="res://textures/ui/gelap_kiri.png" id="9_gelap"]
 [ext_resource type="Material" path="res://materials/judul.tres" id="10_judul"]
+[ext_resource type="PackedScene" path="res://scenes/ui/kontrol_sentuh.tscn" id="11_sentuh"]
 
 [sub_resource type="StyleBoxTexture" id="tanya"]
 texture = ExtResource("8_lingkar")
@@ -190,6 +191,11 @@ max_value = 1.0
 step = 0.001
 value = 1.0
 show_percentage = false
+
+[node name="KontrolSentuh" parent="Permainan" instance=ExtResource("11_sentuh")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
 
 [node name="Hitam" type="ColorRect" parent="." unique_id=457604332]
 unique_name_in_owner = true
@@ -502,6 +508,7 @@ theme = ExtResource("3_136eg")
 color = Color(0, 0, 0, 0.88)
 
 [node name="Kertas" type="TextureRect" parent="CaraMain"]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -542,6 +549,7 @@ theme_override_font_sizes/font_size = 28
 text = "Kontrol"
 
 [node name="Tombol2" type="GridContainer" parent="CaraMain/Kertas"]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 90.0
 offset_top = 205.0
@@ -667,6 +675,122 @@ theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
 theme_override_font_sizes/font_size = 27
 text = "Jeda"
+
+[node name="TombolSentuh" type="GridContainer" parent="CaraMain/Kertas"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 90.0
+offset_top = 205.0
+offset_right = 640.0
+offset_bottom = 860.0
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 2
+
+[node name="Tuts1" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Kiri"
+
+[node name="Guna1" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Geser jempol untuk jalan"
+
+[node name="Tuts2" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Kiri jauh"
+
+[node name="Guna2" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Dorong lewat lingkaran: lari"
+
+[node name="Tuts3" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Kanan"
+
+[node name="Guna3" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Geser untuk melihat"
+
+[node name="Tuts4" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Pakai"
+
+[node name="Guna4" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Ambil, buka, sembunyi"
+
+[node name="Tuts5" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Senter"
+
+[node name="Guna5" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Nyalakan atau matikan"
+
+[node name="Tuts6" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Jongkok"
+
+[node name="Guna6" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Langkah lebih pelan"
+
+[node name="Tuts7" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Tahan napas"
+
+[node name="Guna7" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Tahan saat sembunyi"
+
+[node name="Tuts8" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "II"
+
+[node name="Guna8" type="Label" parent="CaraMain/Kertas/TombolSentuh"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Jeda (atau tombol Kembali)"
 
 [node name="Catatan" type="VBoxContainer" parent="CaraMain/Kertas"]
 layout_mode = 0
