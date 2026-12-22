@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/cloth.gdshader" id="1_wvnwp"]
+[ext_resource type="Texture2D" path="res://textures/noise.res" id="2_o0x45"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_wvnwp")
+shader_parameter/noise = ExtResource("2_o0x45")
+shader_parameter/tint = Color(0.22, 0.06, 0.045, 1)
+shader_parameter/dirt = 0.6
+shader_parameter/sway = 0.0
+shader_parameter/glowback = 0.15

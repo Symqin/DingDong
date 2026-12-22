@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/candle.gd" id="1_a3h8u"]
+[ext_resource type="Material" path="res://materials/logam_666157_30.tres" id="2_qmyrb"]
+[ext_resource type="ArrayMesh" path="res://meshes/lilin_bentuk.res" id="3_lbdjo"]
+[ext_resource type="Material" path="res://materials/polos_9e8c6b_50.tres" id="4_8ijew"]
+[ext_resource type="ArrayMesh" path="res://meshes/lilin_bentuk_2.res" id="5_swip5"]
+[ext_resource type="ArrayMesh" path="res://meshes/lilin_api.res" id="6_1xekh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_10ek6"]
+albedo_color = Color(1, 0.55, 0.18, 1)
+emission_enabled = true
+emission = Color(1, 0.55, 0.18, 1)
+emission_energy_multiplier = 7.0
+
+[node name="Lilin" type="Node3D" unique_id=1039594478]
+script = ExtResource("1_a3h8u")
+
+[node name="Bentuk" type="MeshInstance3D" parent="." unique_id=1792450865]
+material_override = ExtResource("2_qmyrb")
+cast_shadow = 0
+mesh = ExtResource("3_lbdjo")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=748653183]
+material_override = ExtResource("4_8ijew")
+cast_shadow = 0
+mesh = ExtResource("5_swip5")
+
+[node name="Api" type="MeshInstance3D" parent="." unique_id=322206291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.112, 0)
+material_override = SubResource("StandardMaterial3D_10ek6")
+cast_shadow = 0
+mesh = ExtResource("6_1xekh")
+
+[node name="Cahaya" type="OmniLight3D" parent="." unique_id=765539165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+light_color = Color(1, 0.5, 0.18, 1)
+light_energy = 0.55
+shadow_enabled = true
+distance_fade_enabled = true
+distance_fade_begin = 11.0
+distance_fade_shadow = 7.0
+distance_fade_length = 3.0
+omni_range = 3.4
+omni_shadow_mode = 0

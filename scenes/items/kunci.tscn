@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/touch.gd" id="1_yxitk"]
+[ext_resource type="Material" path="res://materials/logam_bf852e_30.tres" id="2_ca4ef"]
+[ext_resource type="Script" path="res://scripts/bevel_box.gd" id="3_7p3gs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2xbhx"]
+size = Vector3(0.24, 0.2, 0.24)
+
+[node name="Kunci" type="StaticBody3D" unique_id=1902711741]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_yxitk")
+prompt = "Ambil kunci"
+
+[node name="Bentuk" type="CollisionShape3D" parent="." unique_id=630739388]
+shape = SubResource("BoxShape3D_2xbhx")
+
+[node name="Kotak" type="MeshInstance3D" parent="." unique_id=2010565590]
+material_override = ExtResource("2_ca4ef")
+cast_shadow = 0
+script = ExtResource("3_7p3gs")
+size = Vector3(0.09, 0.008, 0.012)
+bevel = 0.002
+
+[node name="Kotak2" type="MeshInstance3D" parent="." unique_id=1179842692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035, 0, 0.015)
+material_override = ExtResource("2_ca4ef")
+cast_shadow = 0
+script = ExtResource("3_7p3gs")
+size = Vector3(0.012, 0.008, 0.03)
+bevel = 0.002
+
+[node name="Kotak3" type="MeshInstance3D" parent="." unique_id=586563344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.055, 0, 0)
+material_override = ExtResource("2_ca4ef")
+cast_shadow = 0
+script = ExtResource("3_7p3gs")
+size = Vector3(0.04, 0.008, 0.04)
+bevel = 0.012
+
+[node name="Kilau" type="OmniLight3D" parent="." unique_id=407557063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
+light_color = Color(1, 0.8, 0.4, 1)
+light_energy = 0.12
+omni_range = 0.7

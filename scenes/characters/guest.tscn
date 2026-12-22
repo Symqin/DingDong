@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/guest.gd" id="1_pfspa"]
+[ext_resource type="PackedScene" path="res://scenes/characters/guest_model.tscn" id="2_w62vw"]
+[ext_resource type="AudioStream" path="res://audio/hum.wav" id="3_pdq5h"]
+
+[node name="Guest" type="Node3D" unique_id=245402138]
+script = ExtResource("1_pfspa")
+
+[node name="Model" parent="." unique_id=1511081154 instance=ExtResource("2_w62vw")]
+
+[node name="Navigasi" type="NavigationAgent3D" parent="." unique_id=48300680]
+path_desired_distance = 0.25
+target_desired_distance = 0.35
+radius = 0.3
+
+[node name="Senandung" type="AudioStreamPlayer3D" parent="." unique_id=246829671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0)
+stream = ExtResource("3_pdq5h")
+volume_db = -6.0
+unit_size = 3.2
+max_distance = 26.0
+bus = &"Fx"
+attenuation_filter_cutoff_hz = 3500.0

@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/polos_080706_95.tres" id="1_77pwy"]
+[ext_resource type="ArrayMesh" path="res://meshes/pohon_3_bentuk.res" id="2_4ejd5"]
+
+[node name="Pohon" type="Node3D" unique_id=1389745692]
+
+[node name="Bentuk" type="MeshInstance3D" parent="." unique_id=1814896004]
+material_override = ExtResource("1_77pwy")
+mesh = ExtResource("2_4ejd5")

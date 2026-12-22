@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/kain_boneka_807359.tres" id="1_nkybc"]
+[ext_resource type="ArrayMesh" path="res://meshes/boneka_807359_bentuk.res" id="2_wjarl"]
+[ext_resource type="Material" path="res://materials/polos_9e8c73_35.tres" id="3_61q8d"]
+[ext_resource type="Material" path="res://materials/polos_080504_70.tres" id="4_u6km6"]
+[ext_resource type="Material" path="res://materials/polos_000000_10.tres" id="5_4oshk"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_bcf6n"]
+radius = 0.048
+height = 0.105
+
+[sub_resource type="SphereMesh" id="SphereMesh_fllxw"]
+radius = 0.054
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_2tj2c"]
+radius = 0.008
+height = 0.016
+
+[sub_resource type="SphereMesh" id="SphereMesh_kgstd"]
+radius = 0.008
+height = 0.016
+
+[node name="Boneka" type="Node3D" unique_id=421241117]
+
+[node name="Bentuk" type="MeshInstance3D" parent="." unique_id=1487697025]
+material_override = ExtResource("1_nkybc")
+mesh = ExtResource("2_wjarl")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=264687065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, 0)
+material_override = ExtResource("3_61q8d")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_bcf6n")
+
+[node name="Bentuk3" type="MeshInstance3D" parent="." unique_id=1990008644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.222, 0.014)
+material_override = ExtResource("4_u6km6")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_fllxw")
+
+[node name="Bentuk4" type="MeshInstance3D" parent="." unique_id=1198620008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018, 0.212, -0.043)
+material_override = ExtResource("5_4oshk")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_2tj2c")
+
+[node name="Bentuk5" type="MeshInstance3D" parent="." unique_id=1854573548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018, 0.212, -0.043)
+material_override = ExtResource("5_4oshk")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_kgstd")

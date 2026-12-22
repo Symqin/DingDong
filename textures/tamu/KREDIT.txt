@@ -1,0 +1,5 @@
+Model Tamu dirakit dari dua model contoh VRoid Studio karya VRoid Project (pixiv), lisensi CC0:
+- HairSample_Female (badan, wajah, gaun)
+- Sendagaya Shino (rambut panjang, pita)
+Sumber: https://opengameart.org/content/vroid-studio-cc0-models
+Berkas asli ada di tools/model_tamu. Tekstur diwarnai ulang oleh tools/tekstur_tamu.py.

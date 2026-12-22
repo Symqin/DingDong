@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/kain_boneka_6b140f.tres" id="1_2gp0q"]
+[ext_resource type="ArrayMesh" path="res://meshes/boneka_6b_140f_bentuk.res" id="2_et43c"]
+[ext_resource type="Material" path="res://materials/polos_9e8c73_35.tres" id="3_agb41"]
+[ext_resource type="Material" path="res://materials/polos_080504_70.tres" id="4_n2eey"]
+[ext_resource type="Material" path="res://materials/polos_000000_10.tres" id="5_e35nx"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_7v37r"]
+radius = 0.048
+height = 0.105
+
+[sub_resource type="SphereMesh" id="SphereMesh_mxydd"]
+radius = 0.054
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_5vaca"]
+radius = 0.008
+height = 0.016
+
+[sub_resource type="SphereMesh" id="SphereMesh_2slq1"]
+radius = 0.008
+height = 0.016
+
+[node name="Boneka" type="Node3D" unique_id=1676401257]
+
+[node name="Bentuk" type="MeshInstance3D" parent="." unique_id=1598740848]
+material_override = ExtResource("1_2gp0q")
+mesh = ExtResource("2_et43c")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=1839296032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, 0)
+material_override = ExtResource("3_agb41")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_7v37r")
+
+[node name="Bentuk3" type="MeshInstance3D" parent="." unique_id=1754681848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.222, 0.014)
+material_override = ExtResource("4_n2eey")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_mxydd")
+
+[node name="Bentuk4" type="MeshInstance3D" parent="." unique_id=1305380380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018, 0.212, -0.043)
+material_override = ExtResource("5_e35nx")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_5vaca")
+
+[node name="Bentuk5" type="MeshInstance3D" parent="." unique_id=1191014049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018, 0.212, -0.043)
+material_override = ExtResource("5_e35nx")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_2slq1")

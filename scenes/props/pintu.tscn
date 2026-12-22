@@ -1,0 +1,119 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/door.gd" id="1_e7fwh"]
+[ext_resource type="Material" path="res://materials/kayu_cat.tres" id="2_5adt3"]
+[ext_resource type="Script" path="res://scripts/bevel_box.gd" id="3_ugrnc"]
+[ext_resource type="Material" path="res://materials/logam_735221_45.tres" id="4_orpad"]
+[ext_resource type="Script" path="res://scripts/touch.gd" id="5_qccvr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a87q8"]
+size = Vector3(0.93, 2.1, 0.07)
+
+[node name="Pintu" type="Node3D" unique_id=215160209]
+script = ExtResource("1_e7fwh")
+
+[node name="Engsel" type="Node3D" parent="." unique_id=1088944322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47, 0, 0)
+
+[node name="Kotak" type="MeshInstance3D" parent="Engsel" unique_id=2047463416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.465, 1.05, 0)
+material_override = ExtResource("2_5adt3")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.93, 2.07, 0.035)
+bevel = 0.004
+
+[node name="Kotak2" type="MeshInstance3D" parent="Engsel" unique_id=1833520198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2697, 0.5, -0.018)
+material_override = ExtResource("2_5adt3")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.3348, 0.72, 0.018)
+bevel = 0.008
+
+[node name="Kotak3" type="MeshInstance3D" parent="Engsel" unique_id=204261487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6603, 0.5, -0.018)
+material_override = ExtResource("2_5adt3")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.3348, 0.72, 0.018)
+bevel = 0.008
+
+[node name="Kotak4" type="MeshInstance3D" parent="Engsel" unique_id=1905841867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2697, 0.5, 0.018)
+material_override = ExtResource("2_5adt3")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.3348, 0.72, 0.018)
+bevel = 0.008
+
+[node name="Kotak5" type="MeshInstance3D" parent="Engsel" unique_id=1091188616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6603, 0.5, 0.018)
+material_override = ExtResource("2_5adt3")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.3348, 0.72, 0.018)
+bevel = 0.008
+
+[node name="Kotak6" type="MeshInstance3D" parent="Engsel" unique_id=1134670520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2697, 1.48, -0.018)
+material_override = ExtResource("2_5adt3")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.3348, 0.86, 0.018)
+bevel = 0.008
+
+[node name="Kotak7" type="MeshInstance3D" parent="Engsel" unique_id=501469522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6603, 1.48, -0.018)
+material_override = ExtResource("2_5adt3")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.3348, 0.86, 0.018)
+bevel = 0.008
+
+[node name="Kotak8" type="MeshInstance3D" parent="Engsel" unique_id=1205872907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2697, 1.48, 0.018)
+material_override = ExtResource("2_5adt3")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.3348, 0.86, 0.018)
+bevel = 0.008
+
+[node name="Kotak9" type="MeshInstance3D" parent="Engsel" unique_id=306333644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6603, 1.48, 0.018)
+material_override = ExtResource("2_5adt3")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.3348, 0.86, 0.018)
+bevel = 0.008
+
+[node name="Kotak10" type="MeshInstance3D" parent="Engsel" unique_id=788294647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 1.02, -0.03)
+material_override = ExtResource("4_orpad")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.035, 0.16, 0.008)
+bevel = 0.003
+
+[node name="Kotak11" type="MeshInstance3D" parent="Engsel" unique_id=206456593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 1.05, -0.06)
+material_override = ExtResource("4_orpad")
+cast_shadow = 0
+script = ExtResource("3_ugrnc")
+size = Vector3(0.11, 0.018, 0.018)
+bevel = 0.006
+
+[node name="Kotak12" type="MeshInstance3D" parent="Engsel" unique_id=520908647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 1.02, 0.03)
+material_override = ExtResource("4_orpad")
+script = ExtResource("3_ugrnc")
+size = Vector3(0.035, 0.16, 0.008)
+bevel = 0.003
+
+[node name="Kotak13" type="MeshInstance3D" parent="Engsel" unique_id=481551009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 1.05, 0.06)
+material_override = ExtResource("4_orpad")
+cast_shadow = 0
+script = ExtResource("3_ugrnc")
+size = Vector3(0.11, 0.018, 0.018)
+bevel = 0.006
+
+[node name="Sentuh" type="StaticBody3D" parent="Engsel" unique_id=1346259840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.465, 1.05, 0)
+collision_layer = 24
+collision_mask = 0
+script = ExtResource("5_qccvr")
+prompt = "Buka"
+
+[node name="Bentuk" type="CollisionShape3D" parent="Engsel/Sentuh" unique_id=2080857282]
+shape = SubResource("BoxShape3D_a87q8")

@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/anime_mata.gdshader" id="1_mtdor"]
+[ext_resource type="Texture2D" path="res://textures/tamu/iris.png" id="2_k7ml1"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_mtdor")
+shader_parameter/tex = ExtResource("2_k7ml1")
+shader_parameter/is_iris = true
+shader_parameter/iris_center = Vector2(0.25, 0.51)

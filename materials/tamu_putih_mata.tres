@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/anime_mata.gdshader" id="1_h8of0"]
+[ext_resource type="Texture2D" path="res://textures/tamu/putih_mata.png" id="2_43mg6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_h8of0")
+shader_parameter/tex = ExtResource("2_43mg6")
+shader_parameter/is_iris = false
+shader_parameter/iris_center = Vector2(0.25, 0.51)

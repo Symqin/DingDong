@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/kain_boneka_401f33.tres" id="1_2n4q1"]
+[ext_resource type="ArrayMesh" path="res://meshes/boneka_401f_33_bentuk.res" id="2_w8tm7"]
+[ext_resource type="Material" path="res://materials/polos_9e8c73_35.tres" id="3_ef1gr"]
+[ext_resource type="Material" path="res://materials/polos_080504_70.tres" id="4_n4eu8"]
+[ext_resource type="Material" path="res://materials/polos_000000_10.tres" id="5_4pkmn"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_yyvao"]
+radius = 0.048
+height = 0.105
+
+[sub_resource type="SphereMesh" id="SphereMesh_r3dtt"]
+radius = 0.054
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_5dann"]
+radius = 0.008
+height = 0.016
+
+[sub_resource type="SphereMesh" id="SphereMesh_8taox"]
+radius = 0.008
+height = 0.016
+
+[node name="Boneka" type="Node3D" unique_id=547792402]
+
+[node name="Bentuk" type="MeshInstance3D" parent="." unique_id=1194279621]
+material_override = ExtResource("1_2n4q1")
+mesh = ExtResource("2_w8tm7")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=920019302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, 0)
+material_override = ExtResource("3_ef1gr")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_yyvao")
+
+[node name="Bentuk3" type="MeshInstance3D" parent="." unique_id=799209921]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.222, 0.014)
+material_override = ExtResource("4_n4eu8")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_r3dtt")
+
+[node name="Bentuk4" type="MeshInstance3D" parent="." unique_id=289384315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018, 0.212, -0.043)
+material_override = ExtResource("5_4pkmn")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_5dann")
+
+[node name="Bentuk5" type="MeshInstance3D" parent="." unique_id=644714426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018, 0.212, -0.043)
+material_override = ExtResource("5_4pkmn")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_8taox")

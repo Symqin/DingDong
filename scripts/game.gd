@@ -1,0 +1,69 @@
+extends Node
+## Status global: pengaturan, titik simpan, dan sinyal suara yang bisa didengar Tamu.
+
+signal noise_made(pos: Vector3, radius: float)
+signal settings_changed
+
+const SAVE := "user://settings.cfg"
+
+var checkpoint := 0
+var sensitivity := 1.0
+var volume := 0.8
+var high_quality := true
+var fullscreen := false
+
+
+func _enter_tree() -> void:
+	var keys := {
+		forward = [KEY_W, KEY_UP], back = [KEY_S, KEY_DOWN], left = [KEY_A, KEY_LEFT], right = [KEY_D, KEY_RIGHT],
+		run = [KEY_SHIFT], crouch = [KEY_CTRL, KEY_C], use = [KEY_E], alt = [KEY_F], torch = [KEY_Q], breath = [KEY_SPACE], pause = [KEY_ESCAPE]}
+	for k: String in keys:
+		InputMap.add_action(k)
+		for code: Key in keys[k]:
+			var e := InputEventKey.new()
+			e.physical_keycode = code
+			InputMap.action_add_event(k, e)
+	var click := InputEventMouseButton.new()
+	click.button_index = MOUSE_BUTTON_RIGHT
+	InputMap.action_add_event("breath", click)
+	for b in ["Fx", "Music"]:
+		AudioServer.add_bus()
+		AudioServer.set_bus_name(AudioServer.bus_count - 1, b)
+	var rv := AudioEffectReverb.new()
+	rv.room_size = 0.55
+	rv.damping = 0.6
+	rv.wet = 0.22
+	AudioServer.add_bus_effect(AudioServer.get_bus_index("Fx"), rv)
+	var c := ConfigFile.new()
+	if c.load(SAVE) == OK:
+		sensitivity = c.get_value("s", "sensitivity", 1.0)
+		volume = c.get_value("s", "volume", 0.8)
+		high_quality = c.get_value("s", "high_quality", true)
+		fullscreen = c.get_value("s", "fullscreen", false)
+
+
+func _ready() -> void:
+	apply_settings()
+
+
+func apply_settings() -> void:
+	AudioServer.set_bus_volume_db(0, linear_to_db(maxf(volume, 0.0001)))
+	if DisplayServer.get_name() != "headless":
+		var want := DisplayServer.WINDOW_MODE_FULLSCREEN if fullscreen else DisplayServer.WINDOW_MODE_WINDOWED
+		var now := DisplayServer.window_get_mode()
+		if fullscreen != (now == DisplayServer.WINDOW_MODE_FULLSCREEN):
+			DisplayServer.window_set_mode(want)
+	settings_changed.emit()
+
+
+func save_settings() -> void:
+	var c := ConfigFile.new()
+	c.set_value("s", "sensitivity", sensitivity)
+	c.set_value("s", "volume", volume)
+	c.set_value("s", "high_quality", high_quality)
+	c.set_value("s", "fullscreen", fullscreen)
+	c.save(SAVE)
+
+
+func make_noise(pos: Vector3, radius: float) -> void:
+	noise_made.emit(pos, radius)

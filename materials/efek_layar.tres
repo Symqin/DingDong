@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/post.gdshader" id="1_0mvgg"]
+
+[resource]
+shader = ExtResource("1_0mvgg")
+shader_parameter/danger = 0.0
+shader_parameter/peep = 0.0
+shader_parameter/grain = 0.045

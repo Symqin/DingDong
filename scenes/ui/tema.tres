@@ -1,0 +1,85 @@
+[gd_resource type="Theme" format=3 uid="uid://dfcgbep5vaifo"]
+
+[ext_resource type="FontFile" path="res://fonts/SpecialElite-Regular.ttf" id="1_teks"]
+[ext_resource type="Texture2D" path="res://textures/ui/sapuan.png" id="2_sapuan"]
+
+[sub_resource type="StyleBoxEmpty" id="kosong"]
+content_margin_left = 18.0
+content_margin_top = 10.0
+content_margin_right = 60.0
+content_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="sapuan"]
+content_margin_left = 34.0
+content_margin_top = 10.0
+content_margin_right = 44.0
+content_margin_bottom = 6.0
+texture = ExtResource("2_sapuan")
+
+[sub_resource type="StyleBoxFlat" id="bar_latar"]
+bg_color = Color(0.03, 0.01, 0.01, 0.75)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.45, 0.36, 0.28, 0.55)
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="bar_isi"]
+bg_color = Color(0.72, 0.62, 0.48, 1)
+
+[sub_resource type="StyleBoxFlat" id="geser"]
+bg_color = Color(0.13, 0.06, 0.05, 0.95)
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="geser_isi"]
+bg_color = Color(0.5, 0.04, 0.04, 1)
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="tuts"]
+bg_color = Color(0.17, 0.11, 0.08, 0.95)
+border_width_bottom = 4
+border_color = Color(0.07, 0.04, 0.03, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 2.0
+
+[resource]
+default_font = ExtResource("1_teks")
+Button/colors/font_color = Color(0.78, 0.7, 0.58, 1)
+Button/colors/font_focus_color = Color(1, 0.88, 0.76, 1)
+Button/colors/font_hover_color = Color(1, 0.88, 0.76, 1)
+Button/colors/font_hover_pressed_color = Color(1, 0.6, 0.5, 1)
+Button/colors/font_pressed_color = Color(1, 0.6, 0.5, 1)
+Button/font_sizes/font_size = 40
+Button/styles/focus = SubResource("sapuan")
+Button/styles/hover = SubResource("sapuan")
+Button/styles/hover_pressed = SubResource("sapuan")
+Button/styles/normal = SubResource("kosong")
+Button/styles/pressed = SubResource("sapuan")
+HSlider/styles/grabber_area = SubResource("geser_isi")
+HSlider/styles/grabber_area_highlight = SubResource("geser_isi")
+HSlider/styles/slider = SubResource("geser")
+Label/colors/font_color = Color(0.82, 0.75, 0.63, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0, 0.85)
+Label/constants/shadow_offset_x = 2
+Label/constants/shadow_offset_y = 2
+Label/font_sizes/font_size = 28
+ProgressBar/styles/background = SubResource("bar_latar")
+ProgressBar/styles/fill = SubResource("bar_isi")
+Tuts/base_type = &"Label"
+Tuts/colors/font_color = Color(0.9, 0.83, 0.7, 1)
+Tuts/constants/shadow_offset_x = 0
+Tuts/constants/shadow_offset_y = 0
+Tuts/font_sizes/font_size = 24
+Tuts/styles/normal = SubResource("tuts")

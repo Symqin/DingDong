@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/kain_boneka_59421a.tres" id="1_whbd0"]
+[ext_resource type="ArrayMesh" path="res://meshes/boneka_59421a_bentuk.res" id="2_is3b3"]
+[ext_resource type="Material" path="res://materials/polos_9e8c73_35.tres" id="3_64nr4"]
+[ext_resource type="Material" path="res://materials/polos_080504_70.tres" id="4_4sxpl"]
+[ext_resource type="Material" path="res://materials/polos_000000_10.tres" id="5_cxoiq"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_62i0s"]
+radius = 0.048
+height = 0.105
+
+[sub_resource type="SphereMesh" id="SphereMesh_fttgb"]
+radius = 0.054
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_nrrop"]
+radius = 0.008
+height = 0.016
+
+[sub_resource type="SphereMesh" id="SphereMesh_nk3ko"]
+radius = 0.008
+height = 0.016
+
+[node name="Boneka" type="Node3D" unique_id=415574492]
+
+[node name="Bentuk" type="MeshInstance3D" parent="." unique_id=1138664497]
+material_override = ExtResource("1_whbd0")
+mesh = ExtResource("2_is3b3")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=1731528602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, 0)
+material_override = ExtResource("3_64nr4")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_62i0s")
+
+[node name="Bentuk3" type="MeshInstance3D" parent="." unique_id=504787642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.222, 0.014)
+material_override = ExtResource("4_4sxpl")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_fttgb")
+
+[node name="Bentuk4" type="MeshInstance3D" parent="." unique_id=1639081744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018, 0.212, -0.043)
+material_override = ExtResource("5_cxoiq")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_nrrop")
+
+[node name="Bentuk5" type="MeshInstance3D" parent="." unique_id=1673556636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018, 0.212, -0.043)
+material_override = ExtResource("5_cxoiq")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_nk3ko")

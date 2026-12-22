@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/anime_tekstur.gdshader" id="1_i58cm"]
+[ext_resource type="Texture2D" path="res://textures/tamu/mulut.png" id="2_x3dnr"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_i58cm")
+shader_parameter/tex = ExtResource("2_x3dnr")
+shader_parameter/tint = Color(0.7, 0.68, 0.64, 1)
+shader_parameter/shade = Color(0.5, 0.44, 0.62, 1)
+shader_parameter/edge = 0.0
+shader_parameter/softness = 0.28
+shader_parameter/cutoff = 0.5
+shader_parameter/sway_top = 0.0
+shader_parameter/sway = 0.0

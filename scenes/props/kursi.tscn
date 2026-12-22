@@ -1,0 +1,86 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/kayu_gelap.tres" id="1_sbjfa"]
+[ext_resource type="Script" path="res://scripts/bevel_box.gd" id="2_g0b7u"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kg7vt"]
+size = Vector3(0.42, 0.9, 0.42)
+
+[node name="Kursi" type="Node3D" unique_id=1601518260]
+
+[node name="Kotak" type="MeshInstance3D" parent="." unique_id=1390823028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.175, 0.215, -0.175)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.035, 0.43, 0.035)
+bevel = 0.006
+
+[node name="Kotak2" type="MeshInstance3D" parent="." unique_id=1106449883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.175, 0.215, 0.175)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.035, 0.43, 0.035)
+bevel = 0.006
+
+[node name="Kotak3" type="MeshInstance3D" parent="." unique_id=1460994180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.175, 0.215, -0.175)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.035, 0.43, 0.035)
+bevel = 0.006
+
+[node name="Kotak4" type="MeshInstance3D" parent="." unique_id=1581351346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.175, 0.215, 0.175)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.035, 0.43, 0.035)
+bevel = 0.006
+
+[node name="Kotak5" type="MeshInstance3D" parent="." unique_id=1813897555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.44, 0.035, 0.44)
+bevel = 0.012
+
+[node name="Kotak6" type="MeshInstance3D" parent="." unique_id=205621849]
+transform = Transform3D(1, 0, 0, 0, 0.9945219, -0.104528464, 0, 0.104528464, 0.9945219, -0.18, 0.7, 0.2)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.035, 0.5, 0.035)
+bevel = 0.008
+
+[node name="Kotak7" type="MeshInstance3D" parent="." unique_id=1693821933]
+transform = Transform3D(1, 0, 0, 0, 0.9945219, -0.104528464, 0, 0.104528464, 0.9945219, 0.18, 0.7, 0.2)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.035, 0.5, 0.035)
+bevel = 0.008
+
+[node name="Kotak8" type="MeshInstance3D" parent="." unique_id=1101456744]
+transform = Transform3D(1, 0, 0, 0, 0.9945219, -0.104528464, 0, 0.104528464, 0.9945219, 0, 0.62, 0.202)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.36, 0.06, 0.018)
+bevel = 0.006
+
+[node name="Kotak9" type="MeshInstance3D" parent="." unique_id=1150768535]
+transform = Transform3D(1, 0, 0, 0, 0.9945219, -0.104528464, 0, 0.104528464, 0.9945219, 0, 0.75, 0.215)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.36, 0.06, 0.018)
+bevel = 0.006
+
+[node name="Kotak10" type="MeshInstance3D" parent="." unique_id=1645557997]
+transform = Transform3D(1, 0, 0, 0, 0.9945219, -0.104528464, 0, 0.104528464, 0.9945219, 0, 0.89, 0.229)
+material_override = ExtResource("1_sbjfa")
+script = ExtResource("2_g0b7u")
+size = Vector3(0.36, 0.06, 0.018)
+bevel = 0.006
+
+[node name="Padat" type="StaticBody3D" parent="." unique_id=1809907305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+collision_mask = 0
+
+[node name="Bentuk" type="CollisionShape3D" parent="Padat" unique_id=940578300]
+shape = SubResource("BoxShape3D_kg7vt")

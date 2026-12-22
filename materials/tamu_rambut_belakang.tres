@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/anime_tekstur.gdshader" id="1_pcdi3"]
+[ext_resource type="Texture2D" path="res://textures/tamu/rambut_belakang.png" id="2_b0kx3"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_pcdi3")
+shader_parameter/tex = ExtResource("2_b0kx3")
+shader_parameter/tint = Color(0.72, 0.68, 0.7, 1)
+shader_parameter/shade = Color(0.42, 0.38, 0.55, 1)
+shader_parameter/edge = 0.0
+shader_parameter/softness = 0.28
+shader_parameter/cutoff = 0.5
+shader_parameter/sway_top = 1.4
+shader_parameter/sway = 1.0

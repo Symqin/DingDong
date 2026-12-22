@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="1_xwxvk"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_xwxvk")
+shader_parameter/line_color = Color(0.035, 0.02, 0.035, 1)
+shader_parameter/width = 0.0016

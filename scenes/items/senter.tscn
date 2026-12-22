@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/touch.gd" id="1_vvyvv"]
+[ext_resource type="Material" path="res://materials/logam_590d0a_40.tres" id="2_4danv"]
+[ext_resource type="ArrayMesh" path="res://meshes/senter_bentuk.res" id="3_wo3en"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_objfv"]
+size = Vector3(0.24, 0.2, 0.24)
+
+[node name="Senter" type="StaticBody3D" unique_id=1481057731]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_vvyvv")
+prompt = "Ambil senter"
+
+[node name="Bentuk" type="CollisionShape3D" parent="." unique_id=357428715]
+shape = SubResource("BoxShape3D_objfv")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=476944228]
+material_override = ExtResource("2_4danv")
+mesh = ExtResource("3_wo3en")

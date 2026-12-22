@@ -1,0 +1,101 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/tv.gd" id="1_wucqr"]
+[ext_resource type="Material" path="res://materials/kayu.tres" id="2_1qimx"]
+[ext_resource type="Script" path="res://scripts/bevel_box.gd" id="3_u8ms6"]
+[ext_resource type="Material" path="res://materials/polos_080808_30.tres" id="4_taqww"]
+[ext_resource type="Texture2D" path="res://textures/noise.res" id="5_ir437"]
+[ext_resource type="Material" path="res://materials/logam_59544d_40.tres" id="6_i5nnu"]
+[ext_resource type="Material" path="res://materials/logam_666666_30.tres" id="7_b65nh"]
+[ext_resource type="AudioStream" path="res://audio/tv.wav" id="8_8dxni"]
+[ext_resource type="Script" path="res://scripts/touch.gd" id="9_h0co7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vrrrc"]
+resource_local_to_scene = true
+albedo_color = Color(0.5, 0.65, 0.85, 1)
+emission_enabled = true
+emission = Color(0.5, 0.65, 0.85, 1)
+emission_energy_multiplier = 1.6
+emission_texture = ExtResource("5_ir437")
+uv1_scale = Vector3(3, 9, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1j8o1"]
+size = Vector3(0.8, 0.62, 0.52)
+
+[node name="TV" type="Node3D" unique_id=346659794]
+script = ExtResource("1_wucqr")
+
+[node name="Kotak" type="MeshInstance3D" parent="." unique_id=1989845895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77, 0)
+material_override = ExtResource("2_1qimx")
+script = ExtResource("3_u8ms6")
+size = Vector3(0.72, 0.52, 0.42)
+bevel = 0.03
+
+[node name="Kotak2" type="MeshInstance3D" parent="." unique_id=370170764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07, 0.78, -0.205)
+material_override = ExtResource("4_taqww")
+script = ExtResource("3_u8ms6")
+size = Vector3(0.52, 0.42, 0.03)
+bevel = 0.02
+
+[node name="Layar" type="MeshInstance3D" parent="." unique_id=2007972037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07, 0.78, -0.215)
+material_override = SubResource("StandardMaterial3D_vrrrc")
+script = ExtResource("3_u8ms6")
+size = Vector3(0.45, 0.35, 0.03)
+bevel = 0.012
+
+[node name="Kotak3" type="MeshInstance3D" parent="." unique_id=1920504119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.275, 0.88, -0.215)
+material_override = ExtResource("6_i5nnu")
+cast_shadow = 0
+script = ExtResource("3_u8ms6")
+size = Vector3(0.05, 0.05, 0.02)
+bevel = 0.015
+
+[node name="Kotak4" type="MeshInstance3D" parent="." unique_id=608479095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.275, 0.8, -0.215)
+material_override = ExtResource("6_i5nnu")
+cast_shadow = 0
+script = ExtResource("3_u8ms6")
+size = Vector3(0.05, 0.05, 0.02)
+bevel = 0.015
+
+[node name="Kotak5" type="MeshInstance3D" parent="." unique_id=1693180368]
+transform = Transform3D(0.88294756, -0.46947157, 0, 0.46947157, 0.88294756, 0, 0, 0, 1, -0.14, 1.25, 0.05)
+material_override = ExtResource("7_b65nh")
+script = ExtResource("3_u8ms6")
+size = Vector3(0.007, 0.5, 0.007)
+bevel = 0.0
+
+[node name="Kotak6" type="MeshInstance3D" parent="." unique_id=392950123]
+transform = Transform3D(0.88294756, 0.46947157, 0, -0.46947157, 0.88294756, 0, 0, 0, 1, 0.14, 1.25, 0.05)
+material_override = ExtResource("7_b65nh")
+script = ExtResource("3_u8ms6")
+size = Vector3(0.007, 0.5, 0.007)
+bevel = 0.0
+
+[node name="Cahaya" type="OmniLight3D" parent="." unique_id=1080846061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07, 0.8, -0.5)
+light_color = Color(0.45, 0.62, 1, 1)
+shadow_enabled = true
+omni_range = 4.0
+
+[node name="Suara" type="AudioStreamPlayer3D" parent="." unique_id=190468825]
+stream = ExtResource("8_8dxni")
+volume_db = -20.0
+unit_size = 2.0
+max_distance = 26.0
+bus = &"Fx"
+attenuation_filter_cutoff_hz = 3500.0
+
+[node name="Sentuh" type="StaticBody3D" parent="." unique_id=1185809121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, -0.02)
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("9_h0co7")
+prompt = "Matikan TV"
+
+[node name="Bentuk" type="CollisionShape3D" parent="Sentuh" unique_id=761523090]
+shape = SubResource("BoxShape3D_1j8o1")

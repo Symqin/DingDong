@@ -1,0 +1,805 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1_bo48s"]
+[ext_resource type="Material" path="res://materials/efek_layar.tres" id="2_8qguk"]
+[ext_resource type="Theme" path="res://scenes/ui/tema.tres" id="3_136eg"]
+[ext_resource type="FontFile" path="res://fonts/Nosifer-Regular.ttf" id="4_darah"]
+[ext_resource type="FontFile" path="res://fonts/RockSalt-Regular.ttf" id="5_tangan"]
+[ext_resource type="Texture2D" path="res://textures/ui/kertas.png" id="6_kertas"]
+[ext_resource type="Texture2D" path="res://textures/ui/tetes.png" id="7_tetes"]
+[ext_resource type="Texture2D" path="res://textures/ui/lingkaran.png" id="8_lingkar"]
+[ext_resource type="Texture2D" path="res://textures/ui/gelap_kiri.png" id="9_gelap"]
+[ext_resource type="Material" path="res://materials/judul.tres" id="10_judul"]
+
+[sub_resource type="StyleBoxTexture" id="tanya"]
+texture = ExtResource("8_lingkar")
+modulate_color = Color(0.7, 0.6, 0.48, 0.8)
+
+[sub_resource type="StyleBoxTexture" id="tanya_pilih"]
+texture = ExtResource("8_lingkar")
+modulate_color = Color(0.8, 0.06, 0.05, 1)
+
+[node name="Hud" type="CanvasLayer" unique_id=1721754932]
+process_mode = 3
+script = ExtResource("1_bo48s")
+
+[node name="EfekLayar" type="ColorRect" parent="." unique_id=1958853733]
+unique_name_in_owner = true
+material = ExtResource("2_8qguk")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Permainan" type="Control" parent="." unique_id=775274864]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme = ExtResource("3_136eg")
+
+[node name="TitikBidik" type="ColorRect" parent="Permainan" unique_id=1613113176]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 2.0
+offset_bottom = 2.0
+mouse_filter = 2
+
+[node name="Petunjuk" type="Label" parent="Permainan" unique_id=1196977190]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.6
+anchor_right = 0.5
+anchor_bottom = 0.6
+offset_left = -600.0
+offset_right = 600.0
+offset_bottom = 50.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.8)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Takarir" type="Label" parent="Permainan" unique_id=22578146]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.82
+anchor_right = 0.5
+anchor_bottom = 0.82
+offset_left = -650.0
+offset_right = 650.0
+offset_bottom = 110.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.8)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 34
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Tujuan" type="Label" parent="Permainan" unique_id=186094415]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 48.0
+offset_top = 34.0
+offset_right = 948.0
+offset_bottom = 80.0
+theme_override_fonts/font = ExtResource("5_tangan")
+theme_override_font_sizes/font_size = 24
+autowrap_mode = 3
+
+[node name="Barang" type="Label" parent="Permainan" unique_id=2070254818]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0.7)
+layout_mode = 0
+offset_left = 48.0
+offset_top = 92.0
+offset_right = 948.0
+offset_bottom = 132.0
+theme_override_font_sizes/font_size = 24
+autowrap_mode = 3
+
+[node name="BarSenter" type="Control" parent="Permainan" unique_id=631765357]
+unique_name_in_owner = true
+anchors_preset = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = -70.0
+offset_right = 358.0
+offset_bottom = -40.0
+mouse_filter = 2
+
+[node name="Nama" type="Label" parent="Permainan/BarSenter" unique_id=563388428]
+layout_mode = 0
+theme_override_font_sizes/font_size = 20
+text = "Senter"
+
+[node name="Nilai" type="ProgressBar" parent="Permainan/BarSenter" unique_id=666634185]
+layout_mode = 0
+offset_left = 102.0
+offset_top = 12.0
+offset_right = 302.0
+offset_bottom = 20.0
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+value = 1.0
+show_percentage = false
+
+[node name="BarTenaga" type="Control" parent="Permainan" unique_id=1583709676]
+unique_name_in_owner = true
+anchors_preset = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = -104.0
+offset_right = 358.0
+offset_bottom = -74.0
+mouse_filter = 2
+
+[node name="Nama" type="Label" parent="Permainan/BarTenaga" unique_id=2071533409]
+layout_mode = 0
+theme_override_font_sizes/font_size = 20
+text = "Tenaga"
+
+[node name="Nilai" type="ProgressBar" parent="Permainan/BarTenaga" unique_id=381665847]
+layout_mode = 0
+offset_left = 102.0
+offset_top = 12.0
+offset_right = 302.0
+offset_bottom = 20.0
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+value = 1.0
+show_percentage = false
+
+[node name="BarNapas" type="Control" parent="Permainan" unique_id=1692142761]
+unique_name_in_owner = true
+anchors_preset = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = -138.0
+offset_right = 358.0
+offset_bottom = -108.0
+mouse_filter = 2
+
+[node name="Nama" type="Label" parent="Permainan/BarNapas" unique_id=796910906]
+layout_mode = 0
+theme_override_font_sizes/font_size = 20
+text = "Napas"
+
+[node name="Nilai" type="ProgressBar" parent="Permainan/BarNapas" unique_id=1758608957]
+layout_mode = 0
+offset_left = 102.0
+offset_top = 12.0
+offset_right = 302.0
+offset_bottom = 20.0
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+value = 1.0
+show_percentage = false
+
+[node name="Hitam" type="ColorRect" parent="." unique_id=457604332]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="MenuUtama" type="ColorRect" parent="." unique_id=664733288]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("3_136eg")
+color = Color(0, 0, 0, 0)
+
+[node name="GelapKiri" type="TextureRect" parent="MenuUtama"]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 1250.0
+mouse_filter = 2
+texture = ExtResource("9_gelap")
+expand_mode = 1
+
+[node name="Tetesan" type="TextureRect" parent="MenuUtama"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 215.0
+mouse_filter = 2
+texture = ExtResource("7_tetes")
+expand_mode = 1
+
+[node name="Isi" type="VBoxContainer" parent="MenuUtama" unique_id=587700720]
+layout_mode = 0
+anchor_left = 0.08
+anchor_top = 0.18
+anchor_right = 0.5
+anchor_bottom = 0.9
+theme_override_constants/separation = 6
+
+[node name="Judul" type="Label" parent="MenuUtama/Isi" unique_id=1051848889]
+unique_name_in_owner = true
+material = ExtResource("10_judul")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.03, 0.035, 1)
+theme_override_fonts/font = ExtResource("4_darah")
+theme_override_font_sizes/font_size = 100
+text = "DING DONG"
+
+[node name="Semboyan" type="Label" parent="MenuUtama/Isi" unique_id=1253840825]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_tangan")
+theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(0.72, 0.62, 0.5, 1)
+text = "Jangan bukakan pintu."
+autowrap_mode = 3
+
+[node name="Jarak" type="Control" parent="MenuUtama/Isi" unique_id=1486219189]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+
+[node name="TombolMulai" type="Button" parent="MenuUtama/Isi" unique_id=71450761]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Mulai"
+alignment = 0
+
+[node name="TombolPengaturan" type="Button" parent="MenuUtama/Isi" unique_id=1162776204]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Pengaturan"
+alignment = 0
+
+[node name="TombolKeluar" type="Button" parent="MenuUtama/Isi" unique_id=1542521105]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Keluar"
+alignment = 0
+
+[node name="Jarak2" type="Control" parent="MenuUtama/Isi" unique_id=56403754]
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+
+[node name="BantuanKontrol" type="Label" parent="MenuUtama/Isi" unique_id=1883968995]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.5, 0.45, 0.38, 1)
+text = "Paling seram dengan headphone."
+autowrap_mode = 3
+
+[node name="TombolTanya" type="Button" parent="MenuUtama"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -164.0
+offset_top = -164.0
+offset_right = -56.0
+offset_bottom = -56.0
+tooltip_text = "Cara main"
+theme_override_styles/normal = SubResource("tanya")
+theme_override_styles/hover = SubResource("tanya_pilih")
+theme_override_styles/pressed = SubResource("tanya_pilih")
+theme_override_styles/focus = SubResource("tanya_pilih")
+theme_override_fonts/font = ExtResource("5_tangan")
+theme_override_font_sizes/font_size = 48
+text = "?"
+
+[node name="Jeda" type="ColorRect" parent="." unique_id=1864326836]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("3_136eg")
+color = Color(0, 0, 0, 0.72)
+
+[node name="GelapKiri" type="TextureRect" parent="Jeda"]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 1250.0
+mouse_filter = 2
+texture = ExtResource("9_gelap")
+expand_mode = 1
+
+[node name="Tetesan" type="TextureRect" parent="Jeda"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 215.0
+mouse_filter = 2
+texture = ExtResource("7_tetes")
+expand_mode = 1
+
+[node name="Isi" type="VBoxContainer" parent="Jeda" unique_id=1887099983]
+layout_mode = 0
+anchor_left = 0.08
+anchor_top = 0.18
+anchor_right = 0.5
+anchor_bottom = 0.9
+theme_override_constants/separation = 6
+
+[node name="JudulJeda" type="Label" parent="Jeda/Isi" unique_id=680858917]
+unique_name_in_owner = true
+material = ExtResource("10_judul")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.03, 0.035, 1)
+theme_override_fonts/font = ExtResource("4_darah")
+theme_override_font_sizes/font_size = 76
+text = "Jeda"
+
+[node name="TombolLanjut" type="Button" parent="Jeda/Isi" unique_id=381095886]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Lanjut"
+alignment = 0
+
+[node name="TombolPengaturanJeda" type="Button" parent="Jeda/Isi" unique_id=982504751]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Pengaturan"
+alignment = 0
+
+[node name="TombolMenuJeda" type="Button" parent="Jeda/Isi" unique_id=353717933]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Menu utama"
+alignment = 0
+
+[node name="TombolTanyaJeda" type="Button" parent="Jeda"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -164.0
+offset_top = -164.0
+offset_right = -56.0
+offset_bottom = -56.0
+tooltip_text = "Cara main"
+theme_override_styles/normal = SubResource("tanya")
+theme_override_styles/hover = SubResource("tanya_pilih")
+theme_override_styles/pressed = SubResource("tanya_pilih")
+theme_override_styles/focus = SubResource("tanya_pilih")
+theme_override_fonts/font = ExtResource("5_tangan")
+theme_override_font_sizes/font_size = 48
+text = "?"
+
+[node name="Pengaturan" type="ColorRect" parent="." unique_id=892581941]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("3_136eg")
+color = Color(0, 0, 0, 0.82)
+
+[node name="GelapKiri" type="TextureRect" parent="Pengaturan"]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 1250.0
+mouse_filter = 2
+texture = ExtResource("9_gelap")
+expand_mode = 1
+
+[node name="Tetesan" type="TextureRect" parent="Pengaturan"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 215.0
+mouse_filter = 2
+texture = ExtResource("7_tetes")
+expand_mode = 1
+
+[node name="Isi" type="VBoxContainer" parent="Pengaturan" unique_id=1303747181]
+layout_mode = 0
+anchor_left = 0.08
+anchor_top = 0.18
+anchor_right = 0.5
+anchor_bottom = 0.9
+theme_override_constants/separation = 6
+
+[node name="JudulPengaturan" type="Label" parent="Pengaturan/Isi" unique_id=1738562004]
+unique_name_in_owner = true
+material = ExtResource("10_judul")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.03, 0.035, 1)
+theme_override_fonts/font = ExtResource("4_darah")
+theme_override_font_sizes/font_size = 58
+text = "Pengaturan"
+
+[node name="LabelSensitivitas" type="Label" parent="Pengaturan/Isi" unique_id=589431612]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Sensitivitas mouse"
+autowrap_mode = 3
+
+[node name="Sensitivitas" type="HSlider" parent="Pengaturan/Isi" unique_id=1299228989]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(420, 34)
+layout_mode = 2
+size_flags_horizontal = 0
+min_value = 0.2
+max_value = 3.0
+step = 0.05
+value = 0.2
+
+[node name="LabelVolume" type="Label" parent="Pengaturan/Isi" unique_id=1024173510]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Volume"
+autowrap_mode = 3
+
+[node name="Volume" type="HSlider" parent="Pengaturan/Isi" unique_id=1209856154]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(420, 34)
+layout_mode = 2
+size_flags_horizontal = 0
+max_value = 1.0
+step = 0.05
+
+[node name="TombolGrafis" type="Button" parent="Pengaturan/Isi" unique_id=909060259]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Grafis: Tinggi"
+alignment = 0
+
+[node name="TombolLayar" type="Button" parent="Pengaturan/Isi" unique_id=1019629199]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Layar: Jendela"
+alignment = 0
+
+[node name="TombolKembali" type="Button" parent="Pengaturan/Isi" unique_id=1748108200]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Kembali"
+alignment = 0
+
+[node name="CaraMain" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("3_136eg")
+color = Color(0, 0, 0, 0.88)
+
+[node name="Kertas" type="TextureRect" parent="CaraMain"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -700.0
+offset_top = -500.0
+offset_right = 700.0
+offset_bottom = 460.0
+rotation = -0.012
+pivot_offset = Vector2(700, 480)
+texture = ExtResource("6_kertas")
+expand_mode = 1
+
+[node name="JudulCara" type="Label" parent="CaraMain/Kertas"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 36.0
+offset_right = 700.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(0.42, 0.03, 0.03, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_fonts/font = ExtResource("5_tangan")
+theme_override_font_sizes/font_size = 46
+text = "Cara main"
+
+[node name="Kontrol" type="Label" parent="CaraMain/Kertas"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 140.0
+offset_right = 600.0
+offset_bottom = 195.0
+theme_override_colors/font_color = Color(0.42, 0.03, 0.03, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_fonts/font = ExtResource("5_tangan")
+theme_override_font_sizes/font_size = 28
+text = "Kontrol"
+
+[node name="Tombol2" type="GridContainer" parent="CaraMain/Kertas"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 205.0
+offset_right = 640.0
+offset_bottom = 860.0
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 2
+
+[node name="Tuts1" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "W A S D"
+
+[node name="Guna1" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Jalan"
+
+[node name="Tuts2" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Mouse"
+
+[node name="Guna2" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Melihat sekeliling"
+
+[node name="Tuts3" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Shift"
+
+[node name="Guna3" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Lari (menguras tenaga, berisik)"
+
+[node name="Tuts4" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Ctrl / C"
+
+[node name="Guna4" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Jongkok (langkah lebih pelan)"
+
+[node name="Tuts5" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "E"
+
+[node name="Guna5" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Ambil, pakai, buka, sembunyi"
+
+[node name="Tuts6" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "F"
+
+[node name="Guna6" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Pilihan kedua kalau ada"
+
+[node name="Tuts7" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Q"
+
+[node name="Guna7" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Nyalakan atau matikan senter"
+
+[node name="Tuts8" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Spasi"
+
+[node name="Guna8" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Tahan napas saat sembunyi"
+
+[node name="Tuts9" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"Tuts"
+text = "Esc"
+
+[node name="Guna9" type="Label" parent="CaraMain/Kertas/Tombol2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Jeda"
+
+[node name="Catatan" type="VBoxContainer" parent="CaraMain/Kertas"]
+layout_mode = 0
+offset_left = 735.0
+offset_top = 140.0
+offset_right = 1300.0
+offset_bottom = 860.0
+theme_override_constants/separation = 10
+
+[node name="JudulTujuan2" type="Label" parent="CaraMain/Kertas/Catatan"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.03, 0.03, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_fonts/font = ExtResource("5_tangan")
+theme_override_font_sizes/font_size = 28
+text = "Tujuan"
+
+[node name="IsiTujuan2" type="Label" parent="CaraMain/Kertas/Catatan"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "1. Listrik padam: cari 3 sekring, pasang di gudang.
+2. Cari kunci di kamar orang tua.
+3. Kabur lewat pintu belakang di dapur."
+autowrap_mode = 3
+
+[node name="JudulTanda" type="Label" parent="CaraMain/Kertas/Catatan"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.03, 0.03, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_fonts/font = ExtResource("5_tangan")
+theme_override_font_sizes/font_size = 28
+text = "Tanda-tanda"
+
+[node name="IsiTanda" type="Label" parent="CaraMain/Kertas/Catatan"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Kilau emas: ada sekring di situ.
+Pinggir layar merah: dia dekat. Sisi yang paling merah adalah arahnya.
+Lampu berkedip: dia ada di bawahnya."
+autowrap_mode = 3
+
+[node name="JudulSelamat" type="Label" parent="CaraMain/Kertas/Catatan"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.03, 0.03, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_fonts/font = ExtResource("5_tangan")
+theme_override_font_sizes/font_size = 28
+text = "Supaya selamat"
+
+[node name="IsiSelamat" type="Label" parent="CaraMain/Kertas/Catatan"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.075, 0.05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 27
+text = "Sembunyi di lemari atau kolong sebelum dia melihatmu.
+Tahan napas kalau dia memeriksa.
+Jangan pakai tempat yang sama terus. Dia ingat."
+autowrap_mode = 3
+
+[node name="TombolTutup" type="Button" parent="CaraMain"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -110.0
+offset_top = -76.0
+offset_right = 110.0
+offset_bottom = -14.0
+text = "Kembali"
+
+[node name="Akhir" type="ColorRect" parent="." unique_id=1278579690]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("3_136eg")
+color = Color(0, 0, 0, 1)
+
+[node name="Tetesan" type="TextureRect" parent="Akhir"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 215.0
+mouse_filter = 2
+texture = ExtResource("7_tetes")
+expand_mode = 1
+
+[node name="Isi" type="VBoxContainer" parent="Akhir" unique_id=2047886440]
+layout_mode = 0
+anchor_left = 0.08
+anchor_top = 0.18
+anchor_right = 0.5
+anchor_bottom = 0.9
+theme_override_constants/separation = 6
+
+[node name="JudulAkhir" type="Label" parent="Akhir/Isi" unique_id=1309132116]
+unique_name_in_owner = true
+material = ExtResource("10_judul")
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.03, 0.035, 1)
+theme_override_fonts/font = ExtResource("4_darah")
+theme_override_font_sizes/font_size = 84
+text = "KETEMU"
+
+[node name="TeksAkhir" type="Label" parent="Akhir/Isi" unique_id=2106979472]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Teks akhir cerita."
+autowrap_mode = 3
+
+[node name="Jarak" type="Control" parent="Akhir/Isi" unique_id=740678718]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+
+[node name="TombolUlang" type="Button" parent="Akhir/Isi" unique_id=264166348]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Coba lagi"
+alignment = 0
+
+[node name="TombolMenuAkhir" type="Button" parent="Akhir/Isi" unique_id=227198759]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Menu utama"
+alignment = 0

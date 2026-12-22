@@ -1,0 +1,4 @@
+.godot/
+build/
+tests/godot_lokal.sh
+__pycache__/

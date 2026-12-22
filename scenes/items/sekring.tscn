@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/touch.gd" id="1_h7ksg"]
+[ext_resource type="Material" path="res://materials/polos_b8a880_25.tres" id="2_ee7jo"]
+[ext_resource type="ArrayMesh" path="res://meshes/sekring_bentuk.res" id="3_436ek"]
+[ext_resource type="Material" path="res://materials/logam_cc8c33_30.tres" id="4_rmt7s"]
+[ext_resource type="ArrayMesh" path="res://meshes/sekring_bentuk_2.res" id="5_npuf3"]
+[ext_resource type="ArrayMesh" path="res://meshes/sekring_bentuk_3.res" id="6_icus8"]
+[ext_resource type="Script" path="res://scripts/glint.gd" id="7_kilau"]
+[ext_resource type="Material" path="res://materials/kilau.tres" id="8_kilau"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_kilau"]
+size = Vector2(0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fny0l"]
+size = Vector3(0.24, 0.2, 0.24)
+
+[node name="Sekring" type="StaticBody3D" unique_id=768823863]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_h7ksg")
+prompt = "Ambil sekring"
+
+[node name="Bentuk" type="CollisionShape3D" parent="." unique_id=764549880]
+shape = SubResource("BoxShape3D_fny0l")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=455881093]
+material_override = ExtResource("2_ee7jo")
+cast_shadow = 0
+mesh = ExtResource("3_436ek")
+
+[node name="Bentuk3" type="MeshInstance3D" parent="." unique_id=1186252249]
+material_override = ExtResource("4_rmt7s")
+cast_shadow = 0
+mesh = ExtResource("5_npuf3")
+
+[node name="Bentuk4" type="MeshInstance3D" parent="." unique_id=712013405]
+material_override = ExtResource("4_rmt7s")
+cast_shadow = 0
+mesh = ExtResource("6_icus8")
+
+[node name="Kilau" type="OmniLight3D" parent="." unique_id=1926010653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
+light_color = Color(1, 0.75, 0.35, 1)
+light_energy = 0.2
+omni_range = 0.7
+
+[node name="Bintang" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
+material_override = ExtResource("8_kilau")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_kilau")
+script = ExtResource("7_kilau")

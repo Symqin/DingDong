@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/kain_boneka_806b4d.tres" id="1_018dk"]
+[ext_resource type="ArrayMesh" path="res://meshes/boneka_806b_4d_bentuk.res" id="2_f3qis"]
+[ext_resource type="Material" path="res://materials/polos_9e8c73_35.tres" id="3_mg51l"]
+[ext_resource type="Material" path="res://materials/polos_080504_70.tres" id="4_lq4t4"]
+[ext_resource type="Material" path="res://materials/polos_000000_10.tres" id="5_ss8st"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_w4ljs"]
+radius = 0.048
+height = 0.105
+
+[sub_resource type="SphereMesh" id="SphereMesh_xlgk4"]
+radius = 0.054
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_qltl4"]
+radius = 0.008
+height = 0.016
+
+[sub_resource type="SphereMesh" id="SphereMesh_3e3y5"]
+radius = 0.008
+height = 0.016
+
+[node name="Boneka" type="Node3D" unique_id=2009274196]
+
+[node name="Bentuk" type="MeshInstance3D" parent="." unique_id=736370870]
+material_override = ExtResource("1_018dk")
+mesh = ExtResource("2_f3qis")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=291395944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, 0)
+material_override = ExtResource("3_mg51l")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_w4ljs")
+
+[node name="Bentuk3" type="MeshInstance3D" parent="." unique_id=1117553587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.222, 0.014)
+material_override = ExtResource("4_lq4t4")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_xlgk4")
+
+[node name="Bentuk4" type="MeshInstance3D" parent="." unique_id=2016881269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018, 0.212, -0.043)
+material_override = ExtResource("5_ss8st")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_qltl4")
+
+[node name="Bentuk5" type="MeshInstance3D" parent="." unique_id=242759515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018, 0.212, -0.043)
+material_override = ExtResource("5_ss8st")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_3e3y5")

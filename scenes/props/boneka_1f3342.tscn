@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/kain_boneka_1f3342.tres" id="1_orf3v"]
+[ext_resource type="ArrayMesh" path="res://meshes/boneka_1f_3342_bentuk.res" id="2_p071j"]
+[ext_resource type="Material" path="res://materials/polos_9e8c73_35.tres" id="3_tdria"]
+[ext_resource type="Material" path="res://materials/polos_080504_70.tres" id="4_ytomy"]
+[ext_resource type="Material" path="res://materials/polos_000000_10.tres" id="5_ynwch"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_iycvf"]
+radius = 0.048
+height = 0.105
+
+[sub_resource type="SphereMesh" id="SphereMesh_yh4dt"]
+radius = 0.054
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_pvcmb"]
+radius = 0.008
+height = 0.016
+
+[sub_resource type="SphereMesh" id="SphereMesh_qq0n7"]
+radius = 0.008
+height = 0.016
+
+[node name="Boneka" type="Node3D" unique_id=984345886]
+
+[node name="Bentuk" type="MeshInstance3D" parent="." unique_id=994194256]
+material_override = ExtResource("1_orf3v")
+mesh = ExtResource("2_p071j")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=174416682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, 0)
+material_override = ExtResource("3_tdria")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_iycvf")
+
+[node name="Bentuk3" type="MeshInstance3D" parent="." unique_id=1670133741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.222, 0.014)
+material_override = ExtResource("4_ytomy")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_yh4dt")
+
+[node name="Bentuk4" type="MeshInstance3D" parent="." unique_id=1352256229]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018, 0.212, -0.043)
+material_override = ExtResource("5_ynwch")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_pvcmb")
+
+[node name="Bentuk5" type="MeshInstance3D" parent="." unique_id=613554306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018, 0.212, -0.043)
+material_override = ExtResource("5_ynwch")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_qq0n7")

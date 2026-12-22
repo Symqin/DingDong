@@ -1,0 +1,4 @@
+Nosifer (Typomondo) - SIL Open Font License
+Special Elite (Astigmatic) - Apache License 2.0
+Rock Salt (Sideshow) - Apache License 2.0
+Sumber: https://github.com/google/fonts

@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_tefeu"]
+[ext_resource type="Environment" path="res://materials/lingkungan_malam.tres" id="2_o6xl0"]
+[ext_resource type="PackedScene" path="res://scenes/house.tscn" id="3_tipki"]
+[ext_resource type="PackedScene" path="res://scenes/characters/player.tscn" id="4_85g3d"]
+[ext_resource type="PackedScene" path="res://scenes/characters/guest.tscn" id="5_choun"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="6_ya4ey"]
+
+[node name="Main" type="Node3D" unique_id=1080488296]
+script = ExtResource("1_tefeu")
+
+[node name="Lingkungan" type="WorldEnvironment" parent="." unique_id=1234986730]
+environment = ExtResource("2_o6xl0")
+
+[node name="Bulan" type="DirectionalLight3D" parent="." unique_id=811120764]
+transform = Transform3D(0.9135454, -0.22744425, 0.3372, 0, 0.8290376, 0.5591929, -0.40673664, -0.5108481, 0.7573635, 0, 0, 0)
+light_color = Color(0.5, 0.66, 1, 1)
+light_energy = 0.55
+light_volumetric_fog_energy = 2.2
+light_angular_distance = 0.6
+shadow_enabled = true
+directional_shadow_mode = 1
+directional_shadow_max_distance = 26.0
+
+[node name="Rumah" parent="." unique_id=2107459274 instance=ExtResource("3_tipki")]
+
+[node name="Pemain" parent="." unique_id=1757426205 instance=ExtResource("4_85g3d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0.05, 9)
+
+[node name="Tamu" parent="." unique_id=245402138 node_paths=PackedStringArray("player", "house") instance=ExtResource("5_choun")]
+transform = Transform3D(-0.9271838, 0, 0.3746067, 0, 1, 0, -0.3746067, 0, -0.9271838, 3, 0, 13.2)
+player = NodePath("../Pemain")
+house = NodePath("../Rumah")
+
+[node name="Antarmuka" parent="." unique_id=1721754932 instance=ExtResource("6_ya4ey")]
+
+[node name="KameraMenu" type="Camera3D" parent="." unique_id=2117003809]
+transform = Transform3D(0.9863939, -0.0045028147, -0.16433729, 0, 0.9996248, -0.027389554, 0.16439898, 0.02701689, 0.98602384, 1.15, 1.15, 16.6)
+fov = 38.0
+
+[node name="LampuMenu" type="SpotLight3D" parent="." unique_id=1031457285]
+transform = Transform3D(0.8877545, -0.04518613, -0.45809403, 0, 0.99517035, -0.09816303, 0.46031716, 0.08714467, 0.883467, 1.6, 0.9, 15.9)
+light_color = Color(1, 0.78, 0.55, 1)
+light_energy = 2.2
+light_volumetric_fog_energy = 0.2
+shadow_enabled = true
+spot_range = 6.0
+spot_angle = 16.0
+
+[node name="KameraLubangPintu" type="Camera3D" parent="." unique_id=1072642404]
+transform = Transform3D(-1, 6.0983045e-09, -8.720982e-08, 0, 0.9975641, 0.06975647, 8.742278e-08, 0.06975647, -0.9975641, 3, 1.4, 12.15)
+fov = 78.0
+near = 0.02

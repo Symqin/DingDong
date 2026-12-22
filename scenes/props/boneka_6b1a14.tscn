@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/kain_boneka_6b1a14.tres" id="1_20yb8"]
+[ext_resource type="ArrayMesh" path="res://meshes/boneka_6b_1a_14_bentuk.res" id="2_bc3j7"]
+[ext_resource type="Material" path="res://materials/polos_9e8c73_35.tres" id="3_1apsu"]
+[ext_resource type="Material" path="res://materials/polos_080504_70.tres" id="4_vueo6"]
+[ext_resource type="Material" path="res://materials/polos_000000_10.tres" id="5_n73e8"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_xeu87"]
+radius = 0.048
+height = 0.105
+
+[sub_resource type="SphereMesh" id="SphereMesh_nqe1e"]
+radius = 0.054
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_xe76d"]
+radius = 0.008
+height = 0.016
+
+[sub_resource type="SphereMesh" id="SphereMesh_vojy2"]
+radius = 0.008
+height = 0.016
+
+[node name="Boneka" type="Node3D" unique_id=47955296]
+
+[node name="Bentuk" type="MeshInstance3D" parent="." unique_id=229118022]
+material_override = ExtResource("1_20yb8")
+mesh = ExtResource("2_bc3j7")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=541446712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, 0)
+material_override = ExtResource("3_1apsu")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_xeu87")
+
+[node name="Bentuk3" type="MeshInstance3D" parent="." unique_id=2121983110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.222, 0.014)
+material_override = ExtResource("4_vueo6")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_nqe1e")
+
+[node name="Bentuk4" type="MeshInstance3D" parent="." unique_id=1942300589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018, 0.212, -0.043)
+material_override = ExtResource("5_n73e8")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_xe76d")
+
+[node name="Bentuk5" type="MeshInstance3D" parent="." unique_id=1818160310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018, 0.212, -0.043)
+material_override = ExtResource("5_n73e8")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_vojy2")

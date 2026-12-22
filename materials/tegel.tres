@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/tile.gdshader" id="1_csob3"]
+[ext_resource type="Texture2D" path="res://textures/noise.res" id="2_5jda4"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_csob3")
+shader_parameter/noise = ExtResource("2_5jda4")

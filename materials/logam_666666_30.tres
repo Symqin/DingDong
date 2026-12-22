@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://textures/noise.res" id="1_03bts"]
+
+[resource]
+albedo_color = Color(0.4, 0.4, 0.4, 1)
+metallic = 0.9
+roughness = 0.3
+roughness_texture = ExtResource("1_03bts")
+uv1_scale = Vector3(2, 2, 2)
+uv1_triplanar = true

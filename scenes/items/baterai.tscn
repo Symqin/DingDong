@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/touch.gd" id="1_f1qyu"]
+[ext_resource type="Material" path="res://materials/logam_1f4d29_35.tres" id="2_csjx7"]
+[ext_resource type="ArrayMesh" path="res://meshes/baterai_bentuk.res" id="3_0jriy"]
+[ext_resource type="ArrayMesh" path="res://meshes/baterai_bentuk_2.res" id="4_s6wgl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pqgos"]
+size = Vector3(0.24, 0.2, 0.24)
+
+[node name="Baterai" type="StaticBody3D" unique_id=195522724]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_f1qyu")
+prompt = "Ambil baterai"
+
+[node name="Bentuk" type="CollisionShape3D" parent="." unique_id=988466783]
+shape = SubResource("BoxShape3D_pqgos")
+
+[node name="Bentuk2" type="MeshInstance3D" parent="." unique_id=13142791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018, 0, 0)
+material_override = ExtResource("2_csjx7")
+cast_shadow = 0
+mesh = ExtResource("3_0jriy")
+
+[node name="Bentuk3" type="MeshInstance3D" parent="." unique_id=1743238843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018, 0, 0)
+material_override = ExtResource("2_csjx7")
+cast_shadow = 0
+mesh = ExtResource("4_s6wgl")

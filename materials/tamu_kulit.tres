@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/anime_tekstur.gdshader" id="1_h3aq7"]
+[ext_resource type="Material" path="res://materials/tamu_garis_tepi.tres" id="1_ujr81"]
+[ext_resource type="Texture2D" path="res://textures/tamu/kulit.png" id="2_ujr81"]
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_ujr81")
+shader = ExtResource("1_h3aq7")
+shader_parameter/tex = ExtResource("2_ujr81")
+shader_parameter/tint = Color(0.66, 0.66, 0.66, 1)
+shader_parameter/shade = Color(0.5, 0.44, 0.62, 1)
+shader_parameter/edge = 0.0
+shader_parameter/softness = 0.28
+shader_parameter/cutoff = 0.5
+shader_parameter/sway_top = 0.0
+shader_parameter/sway = 0.0

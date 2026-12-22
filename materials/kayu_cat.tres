@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/wood.gdshader" id="1_sh3wf"]
+[ext_resource type="Texture2D" path="res://textures/noise.res" id="2_0tgrv"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_sh3wf")
+shader_parameter/noise = ExtResource("2_0tgrv")
+shader_parameter/tint = Color(0.21, 0.36, 0.32, 1)
+shader_parameter/gloss = 0.45
+shader_parameter/grain = 0.3
