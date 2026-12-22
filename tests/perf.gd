@@ -8,7 +8,7 @@ func _ready() -> void:
 	print("ukuran render ", get_viewport().get_texture().get_size())
 	for q: bool in [true, false]:
 		Game.high_quality = q
-		m._quality()
+		m.get_node("%Grafis").apply()
 		if q:
 			m.start(1)
 			m.player.has_torch = true

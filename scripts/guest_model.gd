@@ -104,3 +104,7 @@ func _apply(dt: float) -> void:
 	var twitch := _rng.randf_range(-0.09, 0.09) if chase or _rng.randf() < 0.05 else 0.0
 	_turn("J_Bip_C_Neck", Vector3(0, 0, _tilt * 0.4))
 	_turn("J_Bip_C_Head", Vector3(0.2 if chase else (0.28 if pose == Pose.SEARCH else -0.04), twitch, _tilt * 0.6 + twitch))
+
+
+func set_hair_shadow(on: bool) -> void:
+	$Rangka/Rambut.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON if on else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF

@@ -49,8 +49,6 @@ func _ready() -> void:
 	hud.start_pressed.connect(func() -> void: start(1))
 	hud.retry_pressed.connect(func() -> void: _reload(maxi(1, act)))
 	hud.menu_pressed.connect(func() -> void: _reload(0))
-	Game.settings_changed.connect(_quality)
-	_quality()
 	var rain := Sfx.play("rain", -19)
 	rain.bus = "Master"
 	Sfx.play("drone", -17).bus = "Master"
@@ -58,15 +56,6 @@ func _ready() -> void:
 		start(Game.checkpoint)
 	else:
 		_show_menu()
-
-
-func _quality() -> void:
-	var hi := Game.high_quality
-	env.volumetric_fog_enabled = hi
-	env.ssao_enabled = hi
-	get_viewport().scaling_3d_scale = 1.0 if hi else (0.6 if OS.has_feature("mobile") else 0.7)
-	for c in house.candles:
-		c.light.shadow_enabled = hi
 
 
 func _show_menu() -> void:

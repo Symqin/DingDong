@@ -8,13 +8,13 @@ Game horor 3D orang pertama berbahasa Indonesia, dibuat dengan **Godot 4.7.2**. 
 
 ## Unduh dan main (Windows)
 
-1. Buka halaman [**Releases**](https://github.com/Symqin/DingDong/releases/latest) dan unduh `DingDong-v1.1.0-windows.zip`.
+1. Buka halaman [**Releases**](https://github.com/Symqin/DingDong/releases/latest) dan unduh `DingDong-v1.1.1-windows.zip`.
 2. Ekstrak, lalu jalankan `DingDong.exe`. Tidak perlu instalasi.
 3. Kalau muncul peringatan Windows SmartScreen, itu karena berkasnya tidak bertanda tangan digital. Pilih **More info**, lalu **Run anyway**.
 
 ## Unduh dan main (Android)
 
-1. Dari halaman [**Releases**](https://github.com/Symqin/DingDong/releases/latest), unduh `DingDong-v1.1.0-android.apk` langsung di HP.
+1. Dari halaman [**Releases**](https://github.com/Symqin/DingDong/releases/latest), unduh `DingDong-v1.1.1-android.apk` langsung di HP.
 2. Buka berkasnya. Kalau diminta, izinkan pemasangan dari sumber ini.
 
 Perlu Android 7 ke atas, prosesor 64-bit (arm64), dan dukungan Vulkan. Gamenya tidak meminta izin apa pun.
@@ -89,6 +89,7 @@ Ada tiga akhir cerita, satu di antaranya rahasia.
 - Tanda Tamu dekat (merah di pinggir layar): node `EfekLayar` di `scenes/ui/hud.tscn`, parameter `threat_color` dan `threat_strength` (0 = mati). Jarak mulainya di `_process` pada `scripts/main.gd` (8 meter).
 - Kilau sekring: node `Bintang` di `scenes/items/sekring.tscn` (`reach` = jarak terlihat, `idle` = terang saat tidak dilihat), warna di `materials/kilau.tres`.
 - Kendali sentuh: letak dan ukuran tombol di `scenes/ui/kontrol_sentuh.tscn`, kecepatan melihat di `look_speed` pada node teratasnya. Untuk mencobanya di laptop, jalankan game dengan `-- --sentuh`.
+- Berat-ringannya gambar: node `Grafis` di `scenes/main.tscn` (resolusi, hujan, batas FPS). Lampu dan tembok baru otomatis ikut aturannya.
 - Titik sekring minimal tiga. Setelah menggeser benda, jalankan uji untuk memastikan semua masih terjangkau.
 
 ## Uji
@@ -96,6 +97,8 @@ Ada tiga akhir cerita, satu di antaranya rahasia.
 `bash tests/run.sh` menjalankan delapan uji main otomatis, sekitar satu menit. Kalau `godot` tidak ada di PATH, sebutkan lokasinya: `G=/jalur/ke/godot bash tests/run.sh`.
 
 Uji kendali sentuh: `godot --path . --rendering-method mobile --resolution 1600x720 res://tests/touch_test.tscn -- --sentuh <folder gambar>`.
+
+Game terasa berat? `tests/perf.tscn` mengukur FPS, dan `tests/bobot.tscn` menunjukkan bagian mana yang paling berat. Cara menjalankannya ada di baris atas `.gd` masing-masing.
 
 ## Membuat APK
 
