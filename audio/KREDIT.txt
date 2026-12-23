@@ -1,3 +1,3 @@
-door_open*, door_close*, closet: diolah dari "RPG sounds" oleh Kenney Vleugels (www.kenney.nl), CC0 1.0.
+door_open*, door_close*, closet: edited from "RPG sounds" by Kenney Vleugels (www.kenney.nl), CC0 1.0.
 https://opengameart.org/content/50-rpg-sound-effects
-Suara lain disintesis untuk game ini lewat tools/bake_audio.gd.
+All other sounds were synthesized for this game with tools/bake_audio.gd.

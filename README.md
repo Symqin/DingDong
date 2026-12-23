@@ -1,116 +1,135 @@
 # Ding Dong
 
-> *Jangan bukakan pintu.*
+> *Don't open the door.*
 
-Game horor 3D orang pertama berbahasa Indonesia, dibuat dengan **Godot 4.7.2**. Kamu sendirian di rumah pada malam hujan. Ibu baru pulang jam tiga. Lalu bel pintu berbunyi, dan yang berdiri di luar ingin main petak umpet.
+A first-person 3D horror game made with **Godot 4.7.2**. You are home alone on a rainy night. Mom won't be back until three. Then the doorbell rings, and whoever is standing outside wants to play hide and seek.
 
-![Menu utama](docs/menu.jpg)
+**The game itself is in Indonesian.** The [in-game words](#in-game-words) below cover what you need to play.
 
-## Unduh dan main (Windows)
+![Main menu](docs/menu.jpg)
 
-1. Buka halaman [**Releases**](https://github.com/Symqin/DingDong/releases/latest) dan unduh `DingDong-v1.1.1-windows.zip`.
-2. Ekstrak, lalu jalankan `DingDong.exe`. Tidak perlu instalasi.
-3. Kalau muncul peringatan Windows SmartScreen, itu karena berkasnya tidak bertanda tangan digital. Pilih **More info**, lalu **Run anyway**.
+## Download and play (Windows)
 
-## Unduh dan main (Android)
+1. Go to [**Releases**](https://github.com/Symqin/DingDong/releases/latest) and download `DingDong-v1.1.1-windows.zip`.
+2. Extract it and run `DingDong.exe`. No installation needed.
+3. If Windows SmartScreen shows a warning, that is because the file is not digitally signed. Choose **More info**, then **Run anyway**.
 
-1. Dari halaman [**Releases**](https://github.com/Symqin/DingDong/releases/latest), unduh `DingDong-v1.1.1-android.apk` langsung di HP.
-2. Buka berkasnya. Kalau diminta, izinkan pemasangan dari sumber ini.
+## Download and play (Android)
 
-Perlu Android 7 ke atas, prosesor 64-bit (arm64), dan dukungan Vulkan. Gamenya tidak meminta izin apa pun.
+1. On your phone, download `DingDong-v1.1.1-android.apk` from [**Releases**](https://github.com/Symqin/DingDong/releases/latest).
+2. Open the file. If asked, allow installs from this source.
 
-Versi ini baru diuji di emulator. Kalau ada masalah di HP-mu, laporkan lewat [Issues](https://github.com/Symqin/DingDong/issues).
+Requires Android 7 or later, a 64-bit (arm64) processor, and Vulkan support. The game asks for no permissions.
 
-![Kendali sentuh di HP](docs/hp.jpg)
+The Android version has only been tested on an emulator so far. If something goes wrong on your phone, please report it in [Issues](https://github.com/Symqin/DingDong/issues).
 
-Paling seram dengan headphone. Kalau gamenya berat, pilih **Pengaturan > Grafis: Rendah**.
+![Touch controls on a phone](docs/hp.jpg)
 
-**Peringatan isi:** kejutan mendadak (jumpscare), gambar darah, lampu dan layar berkedip.
+Best played with headphones. If the game runs slowly, choose **Pengaturan > Grafis: Rendah** (Settings > Graphics: Low).
 
-## Tangkapan layar
+**Content warning:** jumpscares, images of blood, flickering lights and screen effects.
+
+## Screenshots
 
 | | |
 |---|---|
-| ![Lubang intip](docs/lubang_intip.jpg) | ![Lorong](docs/lorong.jpg) |
-| ![Kilau sekring](docs/sekring.jpg) | ![Tanda bahaya di pinggir layar](docs/tanda_bahaya.jpg) |
+| ![Peephole](docs/lubang_intip.jpg) | ![Hallway](docs/lorong.jpg) |
+| ![Glinting fuse](docs/sekring.jpg) | ![Danger sign at the edge of the screen](docs/tanda_bahaya.jpg) |
 
-## Cara main
+## How to play
 
-Tekan tombol **?** di menu utama atau di layar jeda untuk membuka halaman ini di dalam game.
+Press **?** in the main menu or on the pause screen to open the in-game version of this page (in Indonesian).
 
-| Tombol | Guna |
+| Key | Action |
 |---|---|
-| W A S D | Jalan |
-| Shift | Lari (menguras tenaga, berisik) |
-| Ctrl / C | Jongkok (langkah lebih pelan) |
-| E | Ambil, pakai, buka, sembunyi |
-| F | Pilihan kedua kalau ada |
-| Q | Senter |
-| Spasi / klik kanan | Tahan napas saat sembunyi |
-| Esc | Jeda |
+| W A S D | Walk |
+| Shift | Run (drains stamina, noisy) |
+| Ctrl / C | Crouch (quieter steps) |
+| E | Pick up, use, open, hide |
+| F | Second option, when there is one |
+| Q | Flashlight |
+| Space / right click | Hold your breath while hiding |
+| Esc | Pause |
 
-**Di HP:** geser jempol kiri untuk jalan (dorong melewati lingkaran untuk lari) dan geser sisi kanan untuk melihat. Tombol Pakai, Senter, Jongkok, dan Tahan napas muncul sesuai keadaan. Tombol Kembali = jeda.
+**On a phone:** drag your left thumb to walk (push past the circle to run) and drag on the right side to look around. The action buttons appear when they apply. The Back button pauses the game.
 
-**Tujuan:** saat listrik padam, cari tiga sekring dan pasang di gudang. Lalu cari kunci di kamar orang tua dan kabur lewat pintu belakang di dapur.
+**Goal:** when the power goes out, find three fuses and fit them in the storage room. Then find the key in the parents' bedroom and escape through the back door in the kitchen.
 
-**Tanda-tanda**
-- Kilau emas: ada sekring di situ. Letaknya diacak setiap main.
-- Pinggir layar berdenyut merah: dia dekat. Sisi yang paling merah adalah arahnya.
-- Lampu berkedip atau lilin meredup: dia ada di dekatnya.
+**Signs**
+- Golden glint: there is a fuse there. Fuse locations are random every time you play.
+- Screen edges pulsing red: she is close. The reddest side is the direction she is in.
+- Flickering lamps or dimming candles: she is near them.
 
-**Supaya selamat:** sembunyi sebelum dia melihatmu, tahan napas saat dia memeriksa, dan jangan pakai tempat yang sama terus. Dia ingat.
+**Staying alive:** hide before she sees you, hold your breath while she checks, and don't keep using the same spot. She remembers.
 
-Ada tiga akhir cerita, satu di antaranya rahasia.
+There are three endings, one of them secret.
 
-## Membuka proyeknya
+### In-game words
 
-1. Pasang [Godot 4.7.2](https://godotengine.org/download) atau yang lebih baru di seri 4.7.
+| Indonesian | English |
+|---|---|
+| Mulai / Lanjut / Keluar | Start / Continue / Quit (or leave a hiding spot) |
+| Pengaturan / Jeda / Kembali | Settings / Paused / Back |
+| Grafis: Tinggi / Rendah | Graphics: High / Low |
+| Pakai / Buka | Use / Open |
+| Senter / Jongkok / Tahan napas | Flashlight / Crouch / Hold breath |
+| Tenaga / Napas | Stamina / Breath |
+| Sekring / Kunci / Gudang | Fuse / Key / Storage room |
+| Sembunyi di lemari | Hide in the wardrobe |
+| Matikan TV di ruang keluarga | Turn off the TV in the family room |
+
+## Opening the project
+
+1. Install [Godot 4.7.2](https://godotengine.org/download) or a later 4.7 release.
 2. `git clone https://github.com/Symqin/DingDong.git`
-3. Di Godot, pilih **Import**, arahkan ke `project.godot`, lalu tekan **F5**.
+3. In Godot, choose **Import**, select `project.godot`, then press **F5**.
 
-## Mengubah game lewat editor
-| Mau mengubah | Buka |
+Node names, scene names and code comments are in Indonesian.
+
+## Changing the game in the editor
+
+| To change | Open |
 |---|---|
-| Tata letak rumah, dinding, perabot | `scenes/house.tscn`, node `Navigasi/<nama ruangan>` |
-| Bentuk satu perabot (berlaku di semua tempat) | `scenes/props/` |
-| Letak sekring, baterai, kunci, senter, rute patroli | `scenes/house.tscn`, node `Titik` |
-| Bentuk Tamu / otaknya | `scenes/characters/guest_model.tscn` / `scripts/guest.gd` |
-| Senter dan kamera pemain | `scenes/characters/player.tscn` |
-| Cahaya bulan, kabut, kamera menu | `scenes/main.tscn`, `materials/lingkungan_malam.tres` |
-| Teks menu, letak UI, warna, font | `scenes/ui/hud.tscn`, `scenes/ui/tema.tres` |
-| Warna dan bahan | `materials/` |
-| Suara | ganti berkas di `audio/` dengan nama yang sama |
-| Dialog dan alur cerita | `scripts/main.gd` |
+| House layout, walls, furniture | `scenes/house.tscn`, node `Navigasi/<room name>` |
+| The shape of one piece of furniture (everywhere it is used) | `scenes/props/` |
+| Fuse, battery, key and flashlight locations, patrol route | `scenes/house.tscn`, node `Titik` |
+| The Guest's look / behavior | `scenes/characters/guest_model.tscn` / `scripts/guest.gd` |
+| Flashlight and player camera | `scenes/characters/player.tscn` |
+| Moonlight, fog, menu camera | `scenes/main.tscn`, `materials/lingkungan_malam.tres` |
+| Menu text, UI layout, colors, fonts | `scenes/ui/hud.tscn`, `scenes/ui/tema.tres` |
+| Materials and colors | `materials/` |
+| Sounds | replace files in `audio/`, keeping the same names |
+| Dialogue and story flow | `scripts/main.gd` |
 
-- Perabot baru: seret scene dari `scenes/props` ke bawah ruangan. Jalur Tamu dihitung ulang tiap game dimulai.
-  Lemari, ranjang, lampu, lilin, dan pintu langsung berfungsi tanpa menulis kode.
-- Kotak memakai node `BevelBox`: ubah `Size` dan `Bevel` di Inspector. Bentuk tabrakannya node `Padat` terpisah.
-- Isi halaman "Cara main" (tombol ?): node `CaraMain` di `scenes/ui/hud.tscn`. Font, warna, dan gaya tombol: `scenes/ui/tema.tres`.
-- Tanda Tamu dekat (merah di pinggir layar): node `EfekLayar` di `scenes/ui/hud.tscn`, parameter `threat_color` dan `threat_strength` (0 = mati). Jarak mulainya di `_process` pada `scripts/main.gd` (8 meter).
-- Kilau sekring: node `Bintang` di `scenes/items/sekring.tscn` (`reach` = jarak terlihat, `idle` = terang saat tidak dilihat), warna di `materials/kilau.tres`.
-- Kendali sentuh: letak dan ukuran tombol di `scenes/ui/kontrol_sentuh.tscn`, kecepatan melihat di `look_speed` pada node teratasnya. Untuk mencobanya di laptop, jalankan game dengan `-- --sentuh`.
-- Berat-ringannya gambar: node `Grafis` di `scenes/main.tscn` (resolusi, hujan, batas FPS). Lampu dan tembok baru otomatis ikut aturannya.
-- Titik sekring minimal tiga. Setelah menggeser benda, jalankan uji untuk memastikan semua masih terjangkau.
+- New furniture: drag a scene from `scenes/props` under a room. The Guest's paths are recalculated every time the game starts.
+  Wardrobes, beds, lamps, candles and doors work right away, with no code.
+- Boxes use the `BevelBox` node: change `Size` and `Bevel` in the Inspector. Their collision shape is a separate `Padat` node.
+- "How to play" page (the ? button): node `CaraMain` in `scenes/ui/hud.tscn`. Fonts, colors and button styles: `scenes/ui/tema.tres`.
+- Danger sign (red screen edges): node `EfekLayar` in `scenes/ui/hud.tscn`, parameters `threat_color` and `threat_strength` (0 = off). Its starting distance is in `_process` in `scripts/main.gd` (8 meters).
+- Fuse glint: node `Bintang` in `scenes/items/sekring.tscn` (`reach` = visible distance, `idle` = brightness when not looked at). Its color is in `materials/kilau.tres`.
+- Touch controls: button positions and sizes are in `scenes/ui/kontrol_sentuh.tscn`, look speed is `look_speed` on its root node. To try them on a computer, run the game with `-- --sentuh`.
+- Graphics cost: node `Grafis` in `scenes/main.tscn` (resolution, rain, FPS threshold). New lamps and walls follow its rules automatically.
+- Keep at least three fuse locations. After moving things around, run the tests to make sure everything can still be reached.
 
-## Uji
+## Tests
 
-`bash tests/run.sh` menjalankan delapan uji main otomatis, sekitar satu menit. Kalau `godot` tidak ada di PATH, sebutkan lokasinya: `G=/jalur/ke/godot bash tests/run.sh`.
+`bash tests/run.sh` runs eight automated play tests in about a minute. If `godot` is not in your PATH, give its location: `G=/path/to/godot bash tests/run.sh`.
 
-Uji kendali sentuh: `godot --path . --rendering-method mobile --resolution 1600x720 res://tests/touch_test.tscn -- --sentuh <folder gambar>`.
+Touch control test: `godot --path . --rendering-method mobile --resolution 1600x720 res://tests/touch_test.tscn -- --sentuh <image folder>`.
 
-Game terasa berat? `tests/perf.tscn` mengukur FPS, dan `tests/bobot.tscn` menunjukkan bagian mana yang paling berat. Cara menjalankannya ada di baris atas `.gd` masing-masing.
+Game running slowly? `tests/perf.tscn` measures FPS, and `tests/bobot.tscn` shows which parts cost the most. The command for each is at the top of its `.gd` file.
 
-## Membuat APK
+## Building the APK
 
-Pasang Android SDK dan JDK 17, lalu ekspor dengan preset **Android**. Isi keystore milikmu sendiri di jendela Export; Godot menyimpannya di `.godot/`, yang tidak ikut git.
+Install the Android SDK and JDK 17, then export with the **Android** preset. Enter your own keystore in the Export window; Godot stores it in `.godot/`, which is not tracked by git.
 
-`tools/` berisi pembuat awal scene, tekstur, dan suara. Tidak perlu dijalankan lagi; menjalankannya dengan `--timpa` menghapus suntinganmu.
+`tools/` holds the scripts that first generated the scenes, textures and sounds. You don't need to run them again; running them with `--timpa` overwrites your edits.
 
-## Kredit
+## Credits
 
-- **Inspirasi:** premis lagu "Hide and Seek" / "숨바꼭질" (Ho-ong-i, SeeU, 2012). Lirik, melodi, dan rekamannya tidak dipakai. Game ini karya penggemar dan tidak berafiliasi dengan pembuat lagunya.
-- **Model Tamu:** dirakit dan diwarnai ulang dari [model contoh VRoid Studio](https://opengameart.org/content/vroid-studio-cc0-models) karya VRoid Project (pixiv), CC0. Rincian di `textures/tamu/KREDIT.txt`.
-- **Suara pintu dan lemari:** [RPG sounds](https://opengameart.org/content/50-rpg-sound-effects) oleh Kenney, CC0. Rincian di `audio/KREDIT.txt`.
-- **Font:** Nosifer (OFL 1.1), Special Elite dan Rock Salt (Apache 2.0). Lisensinya ada di `fonts/`.
-- **Mesin:** [Godot Engine](https://godotengine.org), MIT.
-- Dikembangkan dengan bantuan [Claude Code](https://claude.com/claude-code).
+- **Inspiration:** the premise of the song "Hide and Seek" / "숨바꼭질" (Ho-ong-i, SeeU, 2012). Its lyrics, melody and recording are not used. This is a fan work and is not affiliated with the song's creators.
+- **Guest model:** assembled and recolored from the [VRoid Studio sample models](https://opengameart.org/content/vroid-studio-cc0-models) by VRoid Project (pixiv), CC0. Details in `textures/tamu/KREDIT.txt`.
+- **Door and wardrobe sounds:** [RPG sounds](https://opengameart.org/content/50-rpg-sound-effects) by Kenney, CC0. Details in `audio/KREDIT.txt`.
+- **Fonts:** Nosifer (OFL 1.1), Special Elite and Rock Salt (Apache 2.0). Their licenses are in `fonts/`.
+- **Engine:** [Godot Engine](https://godotengine.org), MIT.
+- Developed with the help of [Claude Code](https://claude.com/claude-code).
