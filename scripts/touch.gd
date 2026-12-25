@@ -16,10 +16,10 @@ func text() -> String:
 	if not enabled:
 		return ""
 	if Game.touch:
-		return prompt + ("  /  " + alt_prompt if alt_prompt != "" else "")
-	var s := "[E] " + prompt if prompt != "" else ""
+		return tr(prompt) + ("  /  " + tr(alt_prompt) if alt_prompt != "" else "")
+	var s := "[E] " + tr(prompt) if prompt != "" else ""
 	if alt_prompt != "":
-		s += "    [F] " + alt_prompt
+		s += "    [F] " + tr(alt_prompt)
 	return s
 
 

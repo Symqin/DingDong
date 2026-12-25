@@ -58,6 +58,12 @@ func _ready() -> void:
 		_show_menu()
 
 
+func _notification(what: int) -> void:
+	# Teks berisi angka disusun di sini, jadi disusun ulang saat bahasa diganti.
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		_refresh()
+
+
 func _show_menu() -> void:
 	hud.play_mode(false)
 	hud.show_panel("menu")
@@ -299,7 +305,7 @@ func _spawn_batteries() -> void:
 
 func _refresh() -> void:
 	if act == 2:
-		hud.items("Sekring terpasang %d/3" % fitted + ("   ·   di tangan: %d" % fuses if fuses > 0 else ""))
+		hud.items(tr("Sekring terpasang %d/3") % fitted + (tr("   ·   di tangan: %d") % fuses if fuses > 0 else ""))
 		hud.goal("Pasang sekring di kotak listrik, gudang" if fitted + fuses >= 3 else "Cari sekring cadangan")
 		house.fuse_touch.prompt = "Pasang sekring" if fuses > 0 else "Periksa kotak listrik"
 	elif act == 3:
@@ -312,7 +318,7 @@ func _use_fuse_box() -> void:
 		hud.say("Kotak listrik rumah.", 2.0)
 		return
 	if fuses == 0:
-		hud.say("Butuh tiga sekring. Baru %d yang terpasang." % fitted, 2.5)
+		hud.say(tr("Butuh tiga sekring. Baru %d yang terpasang.") % fitted, 2.5)
 		return
 	fitted += fuses
 	fuses = 0
@@ -444,7 +450,10 @@ func _caught() -> void:
 	hud._black.color.a = 1.0
 	Sfx.play("slam", 0)
 	await _wait(1.2)
-	_finish("bad", "KETEMU", "Kamu kalah petak umpet.\n%s" % (("Tahan napas saat dia" if Game.touch else "Tahan napas dengan Spasi saat dia") + " memeriksa tempatmu." if act == 2 else "Ganti-ganti tempat sembunyi. Dia ingat yang sering kamu pakai."), "Coba lagi dari babak %d" % act)
+	var tip := "Ganti-ganti tempat sembunyi. Dia ingat yang sering kamu pakai."
+	if act == 2:
+		tip = "Tahan napas saat dia memeriksa tempatmu." if Game.touch else "Tahan napas dengan Spasi saat dia memeriksa tempatmu."
+	_finish("bad", "KETEMU", tr("Kamu kalah petak umpet.") + "\n" + tr(tip), tr("Coba lagi dari babak %d") % act)
 
 
 func _finish(id: String, title: String, text: String, retry: String) -> void:

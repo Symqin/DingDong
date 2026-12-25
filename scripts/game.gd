@@ -5,12 +5,15 @@ signal noise_made(pos: Vector3, radius: float)
 signal settings_changed
 
 const SAVE := "user://settings.cfg"
+## Teks di scene dan skrip berbahasa Indonesia; bahasa lain ada di translations/<kode>.po.
+const LANGUAGES := {id = "Indonesia", en = "English"}
 
 var checkpoint := 0
 var sensitivity := 1.0
 var volume := 0.8
 var high_quality := true
 var fullscreen := false
+var language := "id" if OS.get_locale_language() in ["id", "ms", "jv", "su"] else "en"
 ## Layar sentuh: otomatis di HP, atau di komputer lewat `-- --sentuh` untuk mencoba.
 var touch := OS.has_feature("mobile") or "--sentuh" in OS.get_cmdline_user_args()
 
@@ -45,6 +48,11 @@ func _enter_tree() -> void:
 		volume = c.get_value("s", "volume", 0.8)
 		high_quality = c.get_value("s", "high_quality", high_quality)
 		fullscreen = c.get_value("s", "fullscreen", false)
+		# Pengaturan dari versi lama belum punya bahasa: tetap Indonesia seperti sebelumnya.
+		language = c.get_value("s", "language", "id")
+	if language not in LANGUAGES:
+		language = "en"
+	TranslationServer.set_locale(language)
 
 
 func _ready() -> void:
@@ -61,6 +69,13 @@ func apply_settings() -> void:
 	settings_changed.emit()
 
 
+func next_language() -> void:
+	var all := LANGUAGES.keys()
+	language = all[(all.find(language) + 1) % all.size()]
+	TranslationServer.set_locale(language)
+	save_settings()
+
+
 func capture_mouse() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if touch else Input.MOUSE_MODE_CAPTURED
 
@@ -71,6 +86,7 @@ func save_settings() -> void:
 	c.set_value("s", "volume", volume)
 	c.set_value("s", "high_quality", high_quality)
 	c.set_value("s", "fullscreen", fullscreen)
+	c.set_value("s", "language", language)
 	c.save(SAVE)
 
 

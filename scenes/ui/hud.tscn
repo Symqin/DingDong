@@ -275,6 +275,13 @@ size_flags_horizontal = 0
 text = "Pengaturan"
 alignment = 0
 
+[node name="TombolBahasaMenu" type="Button" parent="MenuUtama/Isi"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Bahasa / Language: Indonesia"
+alignment = 0
+
 [node name="TombolKeluar" type="Button" parent="MenuUtama/Isi" unique_id=1542521105]
 unique_name_in_owner = true
 layout_mode = 2
@@ -489,6 +496,13 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Layar: Jendela"
+alignment = 0
+
+[node name="TombolBahasa" type="Button" parent="Pengaturan/Isi"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Bahasa / Language: Indonesia"
 alignment = 0
 
 [node name="TombolKembali" type="Button" parent="Pengaturan/Isi" unique_id=1748108200]

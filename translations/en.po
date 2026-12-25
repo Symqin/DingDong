@@ -1,0 +1,354 @@
+# Terjemahan Inggris. msgid = teks Indonesia persis seperti di scene/skrip.
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+# Tombol sentuh untuk keluar dari tempat sembunyi
+msgctxt "sembunyi"
+msgid "Keluar"
+msgstr "Leave"
+
+# Benda
+msgid "Sembunyi di kolong ranjang"
+msgstr "Hide under the bed"
+
+msgid "Sembunyi di lemari"
+msgstr "Hide in the wardrobe"
+
+msgid "Ambil baterai"
+msgstr "Take the battery"
+
+msgid "Ambil kunci"
+msgstr "Take the key"
+
+msgid "Ambil sekring"
+msgstr "Take the fuse"
+
+msgid "Ambil senter"
+msgstr "Take the flashlight"
+
+msgid "Buka"
+msgstr "Open"
+
+msgid "Tutup"
+msgstr "Close"
+
+msgid "Matikan TV"
+msgstr "Turn off the TV"
+
+msgid "Periksa kotak listrik"
+msgstr "Check the fuse box"
+
+msgid "Pasang sekring"
+msgstr "Fit the fuses"
+
+msgid "Buka pintu belakang"
+msgstr "Open the back door"
+
+msgid "Periksa pintu"
+msgstr "Check the door"
+
+msgid "Intip"
+msgstr "Look through the peephole"
+
+msgid "Bukakan pintu"
+msgstr "Open the door"
+
+msgid "[E] Keluar    [Spasi] Tahan napas"
+msgstr "[E] Leave    [Space] Hold your breath"
+
+# Menu dan pengaturan
+msgid "Jangan bukakan pintu."
+msgstr "Don't open the door."
+
+msgid "Mulai"
+msgstr "Start"
+
+msgid "Pengaturan"
+msgstr "Settings"
+
+msgid "Keluar"
+msgstr "Quit"
+
+msgid "Paling seram dengan headphone."
+msgstr "Scariest with headphones."
+
+msgid "Cara main"
+msgstr "How to play"
+
+msgid "Jeda"
+msgstr "Pause"
+
+msgid "Lanjut"
+msgstr "Continue"
+
+msgid "Menu utama"
+msgstr "Main menu"
+
+msgid "Kembali"
+msgstr "Back"
+
+msgid "Sensitivitas mouse"
+msgstr "Mouse sensitivity"
+
+msgid "Kecepatan melihat"
+msgstr "Look speed"
+
+msgid "Grafis: Tinggi"
+msgstr "Graphics: High"
+
+msgid "Grafis: Rendah"
+msgstr "Graphics: Low"
+
+msgid "Layar: Jendela"
+msgstr "Display: Window"
+
+msgid "Layar: Penuh"
+msgstr "Display: Fullscreen"
+
+msgid "Coba lagi"
+msgstr "Try again"
+
+msgid "Teks akhir cerita."
+msgstr "Ending text."
+
+msgid "Memuat..."
+msgstr "Loading..."
+
+msgid "Bel sebentar lagi berbunyi..."
+msgstr "The doorbell is about to ring..."
+
+msgid "Game gagal dimuat. Coba pasang ulang."
+msgstr "The game failed to load. Try reinstalling it."
+
+# Permainan dan layar sentuh
+msgid "Senter"
+msgstr "Light"
+
+msgid "Tenaga"
+msgstr "Stamina"
+
+msgid "Napas"
+msgstr "Breath"
+
+msgid "Pakai"
+msgstr "Use"
+
+msgid "Jongkok"
+msgstr "Crouch"
+
+msgid "Tahan\nnapas"
+msgstr "Hold\nbreath"
+
+# Cara main
+msgid "Kontrol"
+msgstr "Controls"
+
+msgid "Jalan"
+msgstr "Walk"
+
+msgid "Melihat sekeliling"
+msgstr "Look around"
+
+msgid "Lari (menguras tenaga, berisik)"
+msgstr "Run (drains stamina, noisy)"
+
+msgid "Jongkok (langkah lebih pelan)"
+msgstr "Crouch (quieter steps)"
+
+msgid "Ambil, pakai, buka, sembunyi"
+msgstr "Take, use, open, hide"
+
+msgid "Pilihan kedua kalau ada"
+msgstr "Second option, if there is one"
+
+msgid "Nyalakan atau matikan senter"
+msgstr "Flashlight on or off"
+
+msgid "Spasi"
+msgstr "Space"
+
+msgid "Tahan napas saat sembunyi"
+msgstr "Hold your breath while hiding"
+
+msgid "Kiri"
+msgstr "Left"
+
+msgid "Geser jempol untuk jalan"
+msgstr "Drag your thumb to walk"
+
+msgid "Kiri jauh"
+msgstr "Far left"
+
+msgid "Dorong lewat lingkaran: lari"
+msgstr "Push past the circle: run"
+
+msgid "Kanan"
+msgstr "Right"
+
+msgid "Geser untuk melihat"
+msgstr "Drag to look around"
+
+msgid "Ambil, buka, sembunyi"
+msgstr "Take, open, hide"
+
+msgid "Nyalakan atau matikan"
+msgstr "On or off"
+
+msgid "Langkah lebih pelan"
+msgstr "Quieter steps"
+
+msgid "Tahan napas"
+msgstr "Hold breath"
+
+msgid "Tahan saat sembunyi"
+msgstr "Hold while hiding"
+
+msgid "Jeda (atau tombol Kembali)"
+msgstr "Pause (or the Back button)"
+
+msgid "Tujuan"
+msgstr "Goal"
+
+msgid "1. Listrik padam: cari 3 sekring, pasang di gudang.\n2. Cari kunci di kamar orang tua.\n3. Kabur lewat pintu belakang di dapur."
+msgstr "1. Power out: find 3 fuses, fit them in the storage room.\n2. Find the key in your parents' bedroom.\n3. Escape through the back door in the kitchen."
+
+msgid "Tanda-tanda"
+msgstr "Signs"
+
+msgid "Kilau emas: ada sekring di situ.\nPinggir layar merah: dia dekat. Sisi yang paling merah adalah arahnya.\nLampu berkedip: dia ada di bawahnya."
+msgstr "Golden glint: there is a fuse there.\nRed screen edges: she is close. The reddest side is where she is.\nFlickering lamp: she is right under it."
+
+msgid "Supaya selamat"
+msgstr "Staying alive"
+
+msgid "Sembunyi di lemari atau kolong sebelum dia melihatmu.\nTahan napas kalau dia memeriksa.\nJangan pakai tempat yang sama terus. Dia ingat."
+msgstr "Hide in a wardrobe or under a bed before she sees you.\nHold your breath when she checks.\nDon't reuse a hiding spot. She remembers."
+
+# Babak 1
+msgid "Matikan TV di ruang keluarga"
+msgstr "Turn off the TV in the family room"
+
+msgid "Pesan Ibu: \"Ibu pulang jam tiga. Jangan bukakan pintu untuk siapa pun.\""
+msgstr "Message from Mom: \"I'll be home at three. Don't open the door for anyone.\""
+
+msgid "Bel? Hampir tengah malam begini..."
+msgstr "The doorbell? It's almost midnight..."
+
+msgid "Lihat siapa di pintu depan"
+msgstr "See who is at the front door"
+
+msgid "Terkunci. Ibu bilang jangan dibuka."
+msgstr "Locked. Mom said not to open it."
+
+msgid "Kuncinya macet. Dari luar, ada yang menahan gagangnya."
+msgstr "The lock is stuck. Someone outside is holding the handle."
+
+msgid "\"Kamu sendirian, kan? Main petak umpet, yuk.\""
+msgstr "\"You're all alone, aren't you? Let's play hide and seek.\""
+
+msgid "Tidak ada siapa-siapa."
+msgstr "There's nobody there."
+
+msgid "Tawa itu... dari DALAM rumah."
+msgstr "That laugh... it came from INSIDE the house."
+
+msgid "Ambil senter di meja ruang tamu"
+msgstr "Take the flashlight from the living room table"
+
+# Babak 2
+msgid "Sekringnya putus. Tiga sekring cadangan ada di rumah ini, kotaknya di gudang."
+msgstr "The fuses blew. There are three spares in the house. The fuse box is in the storage room."
+
+msgid "\"Satu... dua... tiga... aku cari, ya.\""
+msgstr "\"One... two... three... ready or not, here I come.\""
+
+msgid "Sekring terpasang %d/3"
+msgstr "Fuses fitted %d/3"
+
+msgid "   ·   di tangan: %d"
+msgstr "   ·   in hand: %d"
+
+msgid "Pasang sekring di kotak listrik, gudang"
+msgstr "Fit the fuses in the storage room fuse box"
+
+msgid "Cari sekring cadangan"
+msgstr "Find the spare fuses"
+
+msgid "Kotak listrik rumah."
+msgstr "The fuse box for the house."
+
+msgid "Butuh tiga sekring. Baru %d yang terpasang."
+msgstr "It needs three fuses. Only %d fitted so far."
+
+msgid "Jantungku berdebar... dia ada di dekat sini."
+msgstr "My heart is pounding... she's somewhere close."
+
+# Babak 3
+msgid "Kunci pintu belakang"
+msgstr "Back door key"
+
+msgid "Kabur lewat pintu belakang di dapur"
+msgstr "Escape through the back door in the kitchen"
+
+msgid "Cari kunci pintu belakang di kamar orang tua"
+msgstr "Find the back door key in your parents' bedroom"
+
+msgid "\"Mau ke mana? Kita belum selesai main.\""
+msgstr "\"Where are you going? We're not done playing.\""
+
+msgid "Lampu menyala. Lampu yang berkedip berarti dia dekat."
+msgstr "The lights are back. If a lamp flickers, she is near it."
+
+msgid "\"Aku sudah hafal tempat sembunyimu.\""
+msgstr "\"I know all your hiding places now.\""
+
+msgid "Terkunci. Kuncinya disimpan Ibu di kamar."
+msgstr "Locked. Mom keeps the key in her bedroom."
+
+msgid "Terkunci."
+msgstr "Locked."
+
+# Akhir cerita
+msgid "\"Kamu membukakan pintu... Tidak ada yang pernah membukakan pintu.\""
+msgstr "\"You opened the door... Nobody ever opens the door.\""
+
+msgid "\"Kalau begitu, sekarang giliranmu yang jaga.\""
+msgstr "\"Then it's your turn to be the seeker.\""
+
+msgid "GILIRANMU"
+msgstr "YOUR TURN"
+
+msgid "Akhir rahasia. Pita merah itu pas di lehermu.\nBesok malam, kamu yang akan menekan bel."
+msgstr "Secret ending. The red ribbon fits your neck perfectly.\nTomorrow night, you will be the one ringing the bell."
+
+msgid "Ulang dari awal"
+msgstr "Start over"
+
+msgid "JAM TIGA"
+msgstr "THREE O'CLOCK"
+
+msgid "Kamu lolos. Ibu menemukanmu di ujung gang, basah kuyup.\nDi rumah, bel pintu masih berbunyi."
+msgstr "You got away. Mom finds you at the end of the alley, soaked through.\nBack at the house, the doorbell is still ringing."
+
+msgid "Main lagi"
+msgstr "Play again"
+
+msgid "KETEMU"
+msgstr "FOUND YOU"
+
+msgid "Kamu kalah petak umpet."
+msgstr "You lost at hide and seek."
+
+msgid "Tahan napas saat dia memeriksa tempatmu."
+msgstr "Hold your breath while she checks your hiding place."
+
+msgid "Tahan napas dengan Spasi saat dia memeriksa tempatmu."
+msgstr "Hold your breath with Space while she checks your hiding place."
+
+msgid "Ganti-ganti tempat sembunyi. Dia ingat yang sering kamu pakai."
+msgstr "Keep changing hiding places. She remembers the ones you use often."
+
+msgid "Coba lagi dari babak %d"
+msgstr "Try again from act %d"

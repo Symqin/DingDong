@@ -43,6 +43,10 @@ func _ready() -> void:
 	%TombolLayar.pressed.connect(func() -> void:
 		Game.fullscreen = not Game.fullscreen
 		_refresh_options())
+	for b: Button in [%TombolBahasa, %TombolBahasaMenu]:
+		b.pressed.connect(func() -> void:
+			Game.next_language()
+			_refresh_options())
 	%TombolKembali.pressed.connect(func() -> void:
 		Game.save_settings()
 		show_panel(_back_to))
@@ -94,8 +98,10 @@ func _open_help(from: String) -> void:
 
 func _refresh_options() -> void:
 	Game.apply_settings()
-	%TombolGrafis.text = "Grafis: " + ("Tinggi" if Game.high_quality else "Rendah")
-	%TombolLayar.text = "Layar: " + ("Penuh" if Game.fullscreen else "Jendela")
+	%TombolGrafis.text = tr("Grafis: Tinggi" if Game.high_quality else "Grafis: Rendah")
+	%TombolLayar.text = tr("Layar: Penuh" if Game.fullscreen else "Layar: Jendela")
+	for b: Button in [%TombolBahasa, %TombolBahasaMenu]:
+		b.text = "Bahasa / Language: " + Game.LANGUAGES[Game.language]
 
 
 func show_panel(n: String) -> void:

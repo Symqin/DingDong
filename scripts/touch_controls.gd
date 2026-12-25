@@ -26,7 +26,7 @@ func _ready() -> void:
 func track(p: Player) -> void:
 	visible = p.control
 	%Pakai.visible = p.spot != null or (p.target != null and p.target.enabled and p.target.prompt != "")
-	%Pakai.get_node("Nama").text = "Keluar" if p.spot else "Pakai"
+	%Pakai.get_node("Nama").text = tr("Keluar", "sembunyi") if p.spot else "Pakai"
 	%Kedua.visible = p.spot == null and p.target != null and p.target.enabled and p.target.alt_prompt != ""
 	%Napas.visible = p.spot != null
 	%Senter.visible = p.has_torch and p.spot == null
